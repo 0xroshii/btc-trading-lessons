@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "generator": "tools/export_lessons.py",
+  "data_as_of_utc": "2026-12-08T07:02:01Z",
+  "lesson_count": 53,
+  "module_lesson_counts": {
+    "htf-context": 8,
+    "levels-liquidity": 9,
+    "risk-invalidation": 9,
+    "execution-partials": 12,
+    "psychology-review": 9,
+    "evidence-limitations": 6
+  },
+  "source_link_count": 156,
+  "unique_source_count": 141,
+  "content_policy": {
+    "kind": "educational",
+    "performance_figures": "not-shipped",
+    "guard": "fail-closed"
+  },
+  "ledger_access": {
+    "mode": "ro",
+    "query_only": true,
+    "single_read_transaction": true,
+    "columns_read": [
+      "lessons.data",
+      "lessons.id",
+      "lessons.updated",
+      "sources.id",
+      "sources.kind",
+      "sources.published",
+      "sources.url"
+    ]
+  },
+  "files": {
+    "lessons.json": {
+      "bytes": 127764,
+      "sha256": "87f952c334ea0f2bc90767d40470fa1a1b666d3e18f3f5b12a46db3268edfbc8"
+    }
+  }
+}

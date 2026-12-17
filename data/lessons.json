@@ -1,0 +1,2085 @@
+{
+  "schema_version": 1,
+  "title": "Bitcoin Trading Lessons",
+  "description": "A read-only study curriculum built from Astronomer's (@astronomer_zero) public trading commentary. Each lesson is his framing of a past situation, not a validated rule.",
+  "attribution": {
+    "name": "Astronomer",
+    "handle": "@astronomer_zero",
+    "profile_url": "https://x.com/astronomer_zero"
+  },
+  "framing_label": "Astronomer's framing — not a validated rule",
+  "data_as_of_utc": "2026-12-08T07:02:01Z",
+  "lesson_count": 53,
+  "modules": [
+    {
+      "id": "htf-context",
+      "order": 1,
+      "title": "HTF Context",
+      "description": "Higher-timeframe framing: separating biases by timeframe, events, regimes, and spot positioning.",
+      "lesson_count": 8,
+      "lesson_ids": [
+        "separate-timeframe-biases",
+        "level-expectation-is-not-a-timing-call",
+        "sequence-actions-by-timeframe",
+        "event-anticipation-versus-release",
+        "spot-and-trading-regime-allocation",
+        "macro-runners-as-spot-hedge-framework",
+        "staged-spot-accumulation-ladder",
+        "sentiment-time-price-deformation"
+      ]
+    },
+    {
+      "id": "levels-liquidity",
+      "order": 2,
+      "title": "Levels & Liquidity",
+      "description": "Ranges, confluence, liquidity, deviations, and how levels are read before acting.",
+      "lesson_count": 9,
+      "lesson_ids": [
+        "range-direction-and-confluence",
+        "liquidity-as-fuel-not-guarantee",
+        "half-fib-retrace-sentiment-flip",
+        "continuation-versus-reversal-confirmation",
+        "wait-out-early-counter-trades",
+        "nested-ranges-project-midrange-objective",
+        "deviation-confirmation-needs-order-flow",
+        "wait-for-range-before-bottom-long",
+        "quantified-bounce-as-range-cue"
+      ]
+    },
+    {
+      "id": "risk-invalidation",
+      "order": 3,
+      "title": "Risk & Invalidation",
+      "description": "Invalidation, stops, sizing, leverage, and when new evidence should change a plan.",
+      "lesson_count": 9,
+      "lesson_ids": [
+        "reasonable-invalidation-and-commitment",
+        "technical-stop-versus-entry-price",
+        "size-relative-to-existing-exposure",
+        "leverage-scales-with-confluence",
+        "bias-expiry-level-precommit",
+        "confirmation-weight-increases-with-structural-risk",
+        "exit-on-new-evidence-before-invalidation",
+        "smaller-size-and-exit-tradeoff",
+        "revise-stated-management-rule"
+      ]
+    },
+    {
+      "id": "execution-partials",
+      "order": 4,
+      "title": "Execution & Partials",
+      "description": "Entries, exits, partial profits, targets, and contingency planning.",
+      "lesson_count": 12,
+      "lesson_ids": [
+        "slow-entry-slow-exit",
+        "missed-add-is-not-a-fill",
+        "partial-profits-and-residual-risk",
+        "partial-profit-breakeven-formula",
+        "execution-over-perfect-targets",
+        "aligned-not-perfect-execution",
+        "time-based-target-execution",
+        "instrument-reference-for-targets",
+        "exit-lowest-entry-layer-first",
+        "contingency-plan-b-for-unreached-target",
+        "pre-place-exit-orders-before-absence",
+        "staged-bottom-positioning"
+      ]
+    },
+    {
+      "id": "psychology-review",
+      "order": 5,
+      "title": "Psychology & Review",
+      "description": "Reviewing outcomes, selectivity, hindsight, social influence, and letting go of plans.",
+      "lesson_count": 9,
+      "lesson_ids": [
+        "reassess-after-a-loss",
+        "review-wins-as-well-as-losses",
+        "difficulty-is-not-reward",
+        "trade-selectivity-and-frequency",
+        "act-without-hindsight",
+        "analysis-before-social-influence",
+        "abandon-invalidated-plan-no-attachment",
+        "distinguish-invalidation-from-discomfort",
+        "pause-public-management-to-protect-decision-quality"
+      ]
+    },
+    {
+      "id": "evidence-limitations",
+      "order": 6,
+      "title": "Evidence & Limitations",
+      "description": "What public commentary can and cannot tell you: plans versus executions, indicators, sentiment, and context.",
+      "lesson_count": 6,
+      "lesson_ids": [
+        "planned-versus-executed",
+        "confluence-not-repeated-indicators",
+        "sentiment-as-a-contrary-input",
+        "words-versus-revealed-positioning",
+        "production-cost-as-historical-context",
+        "cross-market-comparative-study"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "separate-timeframe-biases",
+      "module_id": "htf-context",
+      "module_title": "HTF Context",
+      "module_order": 1,
+      "position": 1,
+      "title": "One asset can have several valid timeframe biases",
+      "topic": "Timeframes",
+      "summary": "Astronomer separates macro, daily and hourly reasoning. A bullish high-timeframe or investment stance can coexist with local short trades, provided they are treated as distinct time horizons.",
+      "points": [
+        "He describes the current shorts as local rather than a high-timeframe bearish call.",
+        "He keeps investment and active-trading stances separate.",
+        "A short-term directional trade does not automatically define the longer-term thesis.",
+        "He leaves room to change the local plan if market conditions change."
+      ],
+      "context": "In his December 6 update, Astronomer says he holds two local BTC shorts and no longs, while explicitly rejecting a high-timeframe bearish stance.",
+      "caveat": "This is Astronomer's framing, not proof that simultaneous horizon-specific views reduce risk. Exposure, correlation, sizing and invalidation still need independent accounting.",
+      "reflection": "Can I identify whether a position is a local trade or an investment thesis without letting one silently justify the other?",
+      "summary_revised_utc": "2026-12-06T02:27:36Z",
+      "sources": [
+        {
+          "id": "x:2095150043909308555",
+          "url": "https://x.com/astronomer_zero/status/2095150043909308555",
+          "published_utc": "2026-09-02T14:01:11Z"
+        },
+        {
+          "id": "x:2102858232087855238",
+          "url": "https://x.com/astronomer_zero/status/2102858232087855238",
+          "published_utc": "2026-09-23T20:30:46Z"
+        },
+        {
+          "id": "x:2105057748014739773",
+          "url": "https://x.com/astronomer_zero/status/2105057748014739773",
+          "published_utc": "2026-09-29T22:10:51Z"
+        },
+        {
+          "id": "x:2105438167579177094",
+          "url": "https://x.com/astronomer_zero/status/2105438167579177094",
+          "published_utc": "2026-09-30T23:22:30Z"
+        },
+        {
+          "id": "x:2105525726846087227",
+          "url": "https://x.com/astronomer_zero/status/2105525726846087227",
+          "published_utc": "2026-10-01T05:10:26Z"
+        },
+        {
+          "id": "x:2107670623489286187",
+          "url": "https://x.com/astronomer_zero/status/2107670623489286187",
+          "published_utc": "2026-10-07T03:13:29Z"
+        },
+        {
+          "id": "x:2109212749708607517",
+          "url": "https://x.com/astronomer_zero/status/2109212749708607517",
+          "published_utc": "2026-10-11T09:21:21Z"
+        },
+        {
+          "id": "x:2113942724516712485",
+          "url": "https://x.com/astronomer_zero/status/2113942724516712485",
+          "published_utc": "2026-10-24T10:36:35Z"
+        },
+        {
+          "id": "x:2117799995676262493",
+          "url": "https://x.com/astronomer_zero/status/2117799995676262493",
+          "published_utc": "2026-11-04T02:04:00Z"
+        },
+        {
+          "id": "x:2120836487608730059",
+          "url": "https://x.com/astronomer_zero/status/2120836487608730059",
+          "published_utc": "2026-11-12T11:09:56Z"
+        },
+        {
+          "id": "x:2122176049144607111",
+          "url": "https://x.com/astronomer_zero/status/2122176049144607111",
+          "published_utc": "2026-11-16T03:52:52Z"
+        },
+        {
+          "id": "x:2126449672642556037",
+          "url": "https://x.com/astronomer_zero/status/2126449672642556037",
+          "published_utc": "2026-11-27T22:54:44Z"
+        },
+        {
+          "id": "x:2128625929803186423",
+          "url": "https://x.com/astronomer_zero/status/2128625929803186423",
+          "published_utc": "2026-12-03T23:02:24Z"
+        },
+        {
+          "id": "x:2129398290865406306",
+          "url": "https://x.com/astronomer_zero/status/2129398290865406306",
+          "published_utc": "2026-12-06T02:11:29Z"
+        }
+      ]
+    },
+    {
+      "id": "level-expectation-is-not-a-timing-call",
+      "module_id": "htf-context",
+      "module_title": "HTF Context",
+      "module_order": 1,
+      "position": 2,
+      "title": "A level expectation is not a timing call",
+      "topic": "Timeframes",
+      "summary": "Astronomer separates the price he expects from when he expects it. On Sep 24 2026 he held a short expecting 83k to break 'eventually', while saying he expected a few bounces first and something 'far less pretty' only later. Two days earlier he had already framed the 75k level as something that would likely 'take weeks'. On Oct 30 2026, with 75k still overhead, he wrote that he wanted the saga over and expected it to close soon, yet immediately added that the last stretch always takes time and named patience as the strength. Each post names a destination without claiming a schedule.",
+      "points": [
+        "State the level and the expected path separately; 'eventually' is not a date.",
+        "Expect noise before the move: he anticipated a few bounces ahead of the break and did not treat them as invalidation.",
+        "A slow target changes position management - patience and carry cost matter instead of repeated re-entry.",
+        "On Sep 22 2026 he pre-committed that 75k would likely 'take weeks', setting the holding expectation before price did anything.",
+        "On Oct 30 2026 he paired 'closing the 75k saga soon' with 'the last stretch takes time, it always does' - enthusiasm about the destination, no schedule attached to it."
+      ],
+      "context": "BTC posts of Sep 22, Sep 24 and Oct 30 2026: a 75k roadmap expected to take weeks, a short held through expected bounces with 83k breaking 'eventually', and a late-October post expecting the 75k saga to finish soon while repeating that the final stretch is slow.",
+      "caveat": "None of these posts supplies a stop, entry, size or expiry, so 'eventually' and 'soon' are effectively unbounded and hard to falsify. A level expectation that never arrives costs carry and opportunity, which none of the posts accounts for, and all were written before the outcomes were known. The 75k objective did later print, but judging the Oct 30 'soon' by that is hindsight, not evidence of timing skill.",
+      "reflection": "If you hold a position on a level expectation with no date, what would you require in advance to distinguish patience from a thesis that has quietly stopped working?",
+      "summary_revised_utc": "2026-11-07T22:28:39Z",
+      "sources": [
+        {
+          "id": "x:2102193031420231847",
+          "url": "https://x.com/astronomer_zero/status/2102193031420231847",
+          "published_utc": "2026-09-22T00:27:30Z"
+        },
+        {
+          "id": "x:2103062445002485955",
+          "url": "https://x.com/astronomer_zero/status/2103062445002485955",
+          "published_utc": "2026-09-24T10:02:14Z"
+        },
+        {
+          "id": "x:2116123653704393076",
+          "url": "https://x.com/astronomer_zero/status/2116123653704393076",
+          "published_utc": "2026-10-30T11:02:49Z"
+        }
+      ]
+    },
+    {
+      "id": "sequence-actions-by-timeframe",
+      "module_id": "htf-context",
+      "module_title": "HTF Context",
+      "module_order": 1,
+      "position": 3,
+      "title": "Sequence exits and entries by timeframe",
+      "topic": "Timeframes",
+      "summary": "Astronomer describes a top-down execution order: when local and high-timeframe exposure coexist, remove the later, more vulnerable local exposure before reducing the older high-timeframe position. This is his stated routine, not a universal ordering rule.",
+      "points": [
+        "Separate local and high-timeframe campaigns before managing them.",
+        "In his framework, close later-entered local exposure before older high-timeframe exposure.",
+        "He frames later entries as more vulnerable because they are closer to current price.",
+        "Reducing exposure comes before opening the next planned position."
+      ],
+      "context": "BTC post on 8 Nov 2026: after LTF shorts were already addressed, he reported taking the main partial on the 86k-origin HTF short below the 75k objective; prospective longs and spot buys remained unexecuted.",
+      "caveat": "This is Astronomer’s disclosed management logic. It does not establish that the sequence is suitable for another trader, account, liquidity condition, or correlated portfolio.",
+      "reflection": "What position-level evidence would you need to distinguish a deliberate timeframe sequence from merely closing the most profitable leg?",
+      "summary_revised_utc": "2026-11-08T23:07:33Z",
+      "sources": [
+        {
+          "id": "x:2119388617084940551",
+          "url": "https://x.com/astronomer_zero/status/2119388617084940551",
+          "published_utc": "2026-11-08T11:16:37Z"
+        },
+        {
+          "id": "x:2119565413550088231",
+          "url": "https://x.com/astronomer_zero/status/2119565413550088231",
+          "published_utc": "2026-11-08T22:59:08Z"
+        }
+      ]
+    },
+    {
+      "id": "event-anticipation-versus-release",
+      "module_id": "htf-context",
+      "module_title": "HTF Context",
+      "module_order": 1,
+      "position": 4,
+      "title": "Separate a news event from the market’s anticipation of it",
+      "topic": "Market structure",
+      "summary": "Astronomer frames his FOMC reversal short as a move expected to top before the event, and says the historical examples he reviewed were useful for setting expectations rather than defining an exact target. In a Dec. 4 update, he conditionally expected a daily low ahead of Dec. 9 if the setup recurred.",
+      "points": [
+        "He distinguishes pre-event positioning from the event timestamp itself.",
+        "He says four historical observations were too few for a unanimous conclusion.",
+        "His cited 7–15% excursion range was presented as expectation-setting, not a target rule.",
+        "His Dec. 4 timing update remains conditional: a daily low is expected only if the setup works again."
+      ],
+      "context": "BTC FOMC-reversal follow-ups, including a Dec. 4, 2026 conditional daily-low window through Dec. 9; this is Astronomer's event interpretation, not a signal.",
+      "caveat": "Four observations are explicitly a small sample, and the underlying events, selection method, timezone/session definition, and execution costs are absent. This is not a validated forecast model.",
+      "reflection": "How would the conclusion change if the event sample were expanded and pre-event conditions were defined in advance?",
+      "summary_revised_utc": "2026-12-05T20:36:24Z",
+      "sources": [
+        {
+          "id": "x:2080598947245207644",
+          "url": "https://x.com/astronomer_zero/status/2080598947245207644",
+          "published_utc": "2026-07-24T10:20:19Z"
+        },
+        {
+          "id": "x:2097114674395574463",
+          "url": "https://x.com/astronomer_zero/status/2097114674395574463",
+          "published_utc": "2026-09-08T00:07:55Z"
+        },
+        {
+          "id": "x:2100189557375529100",
+          "url": "https://x.com/astronomer_zero/status/2100189557375529100",
+          "published_utc": "2026-09-16T11:46:24Z"
+        },
+        {
+          "id": "x:2128947429999534178",
+          "url": "https://x.com/astronomer_zero/status/2128947429999534178",
+          "published_utc": "2026-12-04T20:19:55Z"
+        }
+      ]
+    },
+    {
+      "id": "spot-and-trading-regime-allocation",
+      "module_id": "htf-context",
+      "module_title": "HTF Context",
+      "module_order": 1,
+      "position": 5,
+      "title": "Separate spot holding from active trading by market regime",
+      "topic": "Risk management",
+      "summary": "Astronomer argues that longer-duration spot exposure and a separate trading account can play different roles: in his view, spot is better suited to trends and active trading to ranges, with the combination intended to reduce psychological and material concentration in one approach.",
+      "points": [
+        "Keep the spot and trading roles conceptually separate.",
+        "Match the tool to the market regime: he associates spot with trends and trading with ranges.",
+        "Do not treat a short-term trading gain as erasing a spot drawdown; their horizons differ.",
+        "Astronomer presents the combination as a robustness framework, not as a guaranteed hedge."
+      ],
+      "context": "BTC bear-market reflection; Astronomer says his spot account averaged 65k and was down about 30%, while his trading account was up roughly 30% over recent months. Those figures are his self-reported accounting, not audited performance.",
+      "caveat": "This is Astronomer's personal framework and the cited performance is unaudited. Separate accounts can still be directionally correlated, and the post gives no allocation, risk limit, execution cost, tax, or rebalancing rules.",
+      "reflection": "What evidence would show that the market is trending or ranging strongly enough to justify changing the balance between spot exposure and active trading?",
+      "summary_revised_utc": "2026-12-05T22:28:14Z",
+      "sources": [
+        {
+          "id": "x:2129336825600999756",
+          "url": "https://x.com/astronomer_zero/status/2129336825600999756",
+          "published_utc": "2026-12-05T22:07:15Z"
+        }
+      ]
+    },
+    {
+      "id": "macro-runners-as-spot-hedge-framework",
+      "module_id": "htf-context",
+      "module_title": "HTF Context",
+      "module_order": 1,
+      "position": 6,
+      "title": "Consider whether small long-duration runners can offset spot risk",
+      "topic": "Risk management",
+      "summary": "Astronomer presents an advanced end-of-bear-market execution refinement: after taking profits on a high-conviction macro-range short, he suggests retaining perhaps 30% until multi-month higher-timeframe confirmation so the residual short can partly hedge existing spot while spot buying becomes more comfortable.",
+      "points": [
+        "Take profit on a clear-conviction short rather than treating the full target as all-or-nothing.",
+        "He suggests a residual position of perhaps 30%, not a universal fixed allocation.",
+        "Keep that runner only until multi-month higher-timeframe confirmation is received.",
+        "In his framework, the runner partly offsets existing spot exposure while further spot buying is considered."
+      ],
+      "context": "Astronomer's retrospective on closing the historical BTC 86k short at 62k; he labels the refinement specifically useful near the end of a bear market.",
+      "caveat": "This is Astronomer's attributed discretionary framework, not independently validated advice. The post gives no definition of multi-month confirmation, account sizing, hedge ratio, costs, liquidation constraints, or execution venue; 'perhaps 30%' is explicitly tentative.",
+      "reflection": "What observable higher-timeframe evidence would justify retaining a hedge runner, and what maximum residual risk would still be acceptable if the market reverses?",
+      "summary_revised_utc": "2026-12-05T21:49:17Z",
+      "sources": [
+        {
+          "id": "x:2128943362933985574",
+          "url": "https://x.com/astronomer_zero/status/2128943362933985574",
+          "published_utc": "2026-12-04T20:03:46Z"
+        },
+        {
+          "id": "x:2129153673427366324",
+          "url": "https://x.com/astronomer_zero/status/2129153673427366324",
+          "published_utc": "2026-12-05T09:59:28Z"
+        }
+      ]
+    },
+    {
+      "id": "staged-spot-accumulation-ladder",
+      "module_id": "htf-context",
+      "module_title": "HTF Context",
+      "module_order": 1,
+      "position": 7,
+      "title": "Stage spot accumulation into a numbered plan",
+      "topic": "Risk management",
+      "summary": "Astronomer describes treating BTC below a stated value threshold as an opportunity to accumulate spot while waiting for a higher-low condition, rather than presenting the threshold alone as confirmation.",
+      "points": [
+        "Separate a value zone from the confirmation condition.",
+        "Use staged spot buying rather than assuming a single exact bottom.",
+        "Treat the approach as Astronomer's discretionary framework, not a validated rule."
+      ],
+      "context": "February 2023 BTC commentary after Astronomer reconsidered a prior trap thesis; he named 21.5k as a value threshold and sought a higher low for a prospective bull-run spot allocation.",
+      "caveat": "This is historical, attributed commentary. The post supplies no allocation schedule, invalidation, position size, or independently tested evidence that the level or higher-low condition works generally.",
+      "reflection": "What concrete confirmation and allocation rules would be needed before a value threshold becomes an executable spot-accumulation plan?",
+      "summary_revised_utc": "2026-12-06T05:10:15Z",
+      "sources": [
+        {
+          "id": "x:1621656407022903297",
+          "url": "https://x.com/astronomer_zero/status/1621656407022903297",
+          "published_utc": "2023-02-03T23:46:31Z"
+        },
+        {
+          "id": "x:2117022008286618019",
+          "url": "https://x.com/astronomer_zero/status/2117022008286618019",
+          "published_utc": "2026-11-01T22:32:33Z"
+        },
+        {
+          "id": "x:2125694146300277175",
+          "url": "https://x.com/astronomer_zero/status/2125694146300277175",
+          "published_utc": "2026-11-25T20:52:32Z"
+        },
+        {
+          "id": "x:2126160681384943931",
+          "url": "https://x.com/astronomer_zero/status/2126160681384943931",
+          "published_utc": "2026-11-27T03:46:23Z"
+        }
+      ]
+    },
+    {
+      "id": "sentiment-time-price-deformation",
+      "module_id": "htf-context",
+      "module_title": "HTF Context",
+      "module_order": 1,
+      "position": 8,
+      "title": "Sentiment contracts with time and expands with price",
+      "topic": "Research process",
+      "summary": "Crowd mood moves along the time and price axes independently of price direction: a bearish timeline can persist while price still falls, so 'everyone is bearish' is not itself a bottom signal. On Oct 26 2026 he adds that the effect is measurable as a convex long-term versus short-term discrepancy in posted behaviour and context, and must be verified in orders. Across all three posts the claim is that timing - not the existence of a bearish consensus - decides whether the move still pays.",
+      "points": [
+        "Sentiment contracts with time and expands with price - time and price deform mood, not the reverse.",
+        "A bearish timeline can stay bearish even as price continues lower; being bearish does not stop further downside.",
+        "Do not treat 'the timeline is bearish' as evidence price has already discounted the move.",
+        "He describes the read as a convex long-term versus short-term discrepancy in posting behaviour, verified through orders.",
+        "Let sentiment deform in the time dimension while price stays stationary before concluding a turn."
+      ],
+      "context": "Oct 26 2026 post ('the timeline is bearish... I will see you sub 79.2k'), the Nov 2 2026 'timeline is even more bearish now' post, and his Oct 29 note that 'sentiment deforms in the time dimension, while price can still remain stationary' during the high-timeframe short partial.",
+      "caveat": "A framework statement repeated across posts, not a validated rule. He does not publish the measurement method, the sample, or how a 'convex discrepancy' is quantified, and the subsequent move is his own account.",
+      "reflection": "When sentiment looks extreme, am I waiting for price and order-flow confirmation instead of fading the crowd purely because 'everyone agrees'?",
+      "summary_revised_utc": "2026-11-03T10:57:44Z",
+      "sources": [
+        {
+          "id": "x:2114512761598386579",
+          "url": "https://x.com/astronomer_zero/status/2114512761598386579",
+          "published_utc": "2026-10-26T00:21:42Z"
+        },
+        {
+          "id": "x:2115931801961238917",
+          "url": "https://x.com/astronomer_zero/status/2115931801961238917",
+          "published_utc": "2026-10-29T22:20:28Z"
+        },
+        {
+          "id": "x:2117384314585485567",
+          "url": "https://x.com/astronomer_zero/status/2117384314585485567",
+          "published_utc": "2026-11-02T22:32:14Z"
+        }
+      ]
+    },
+    {
+      "id": "range-direction-and-confluence",
+      "module_id": "levels-liquidity",
+      "module_title": "Levels & Liquidity",
+      "module_order": 2,
+      "position": 1,
+      "title": "Use range location with independent confluence",
+      "topic": "Market structure",
+      "summary": "Astronomer framed BTC and ETH range ideas around local range location and expected rotation, citing separate contextual evidence rather than a single indicator.",
+      "points": [
+        "Start with the range location and intended rotation.",
+        "He distinguishes a countertrend scalp near a local low from a swing-short idea above local highs.",
+        "He treated absorption and CVD as additional, separate evidence.",
+        "He stated that a breakdown would invalidate the setup."
+      ],
+      "context": "BTC hourly range posts and his September 19 ETH range-location commentary; execution details and numeric range boundaries were not consistently stated.",
+      "caveat": "The posts do not quantify the range boundaries, CVD, absorption, or invalidation levels; these are Astronomer's stated observations, not independently reconstructed signals.",
+      "reflection": "What evidence would demonstrate a reclaim rather than a temporary bounce, and which component would invalidate the range-rotation thesis?",
+      "summary_revised_utc": "2026-10-19T04:11:17Z",
+      "sources": [
+        {
+          "id": "x:2101417436881031630",
+          "url": "https://x.com/astronomer_zero/status/2101417436881031630",
+          "published_utc": "2026-09-19T21:05:34Z"
+        },
+        {
+          "id": "x:2102554728202915892",
+          "url": "https://x.com/astronomer_zero/status/2102554728202915892",
+          "published_utc": "2026-09-23T00:24:45Z"
+        },
+        {
+          "id": "x:2106001722317721676",
+          "url": "https://x.com/astronomer_zero/status/2106001722317721676",
+          "published_utc": "2026-10-02T12:41:52Z"
+        },
+        {
+          "id": "x:2106952722138460424",
+          "url": "https://x.com/astronomer_zero/status/2106952722138460424",
+          "published_utc": "2026-10-05T03:40:48Z"
+        },
+        {
+          "id": "x:2109254091759321310",
+          "url": "https://x.com/astronomer_zero/status/2109254091759321310",
+          "published_utc": "2026-10-11T12:05:38Z"
+        }
+      ]
+    },
+    {
+      "id": "liquidity-as-fuel-not-guarantee",
+      "module_id": "levels-liquidity",
+      "module_title": "Levels & Liquidity",
+      "module_order": 2,
+      "position": 2,
+      "title": "Liquidity can support a move without guaranteeing it",
+      "topic": "Market structure",
+      "summary": "Astronomer describes liquidation heatmaps as estimates rather than deterministic signals. In his view, unusually large and concentrated estimated liquidity can make the map more informative, but it remains contextual evidence rather than a stand-alone trade trigger.",
+      "points": [
+        "Treat liquidation heatmaps as estimates, not prediction machines.",
+        "He gives more weight when the estimated liquidity is unusually large relative to normal noise.",
+        "Combine the map with sentiment and price context rather than using it alone.",
+        "An apparent liquidity pool can support a directional thesis without guaranteeing timing or outcome."
+      ],
+      "context": "BTC retrospective on Astronomer's late-September downside thesis; he attributes the setup to an estimated $2bn of liquidity and bullish X sentiment. The amount and method are his claims, not independently verified here.",
+      "caveat": "No source methodology, sample, map settings, or independently audited liquidation amount is supplied. This is Astronomer's technique and interpretation, not a validated universal rule.",
+      "reflection": "What independent evidence would be required before treating an estimated liquidity cluster as actionable rather than merely directional context?",
+      "summary_revised_utc": "2026-11-14T21:02:13Z",
+      "sources": [
+        {
+          "id": "x:2111934750177087924",
+          "url": "https://x.com/astronomer_zero/status/2111934750177087924",
+          "published_utc": "2026-10-18T21:37:36Z"
+        },
+        {
+          "id": "x:2121039830998204631",
+          "url": "https://x.com/astronomer_zero/status/2121039830998204631",
+          "published_utc": "2026-11-13T00:37:57Z"
+        }
+      ]
+    },
+    {
+      "id": "half-fib-retrace-sentiment-flip",
+      "module_id": "levels-liquidity",
+      "module_title": "Levels & Liquidity",
+      "module_order": 2,
+      "position": 3,
+      "title": "The 0.5 retracement as a sentiment boundary",
+      "topic": "Market structure",
+      "summary": "Astronomer uses the 0.5 Fibonacci retracement as a psychological boundary rather than a mechanical signal. His September argument was that the healthiest moves come off a retrace deeper than 0.5, because below that level the lows sit closer than the highs and a crowd turns bearish through proximity alone. In a Nov 1 clarification he says the fibs on the chart were only there to show that 0.5 aligns with 75k, and that 0.5 and below is where sentiment is often expected to flip - while stating that the alignment alone is not a prediction that 75k trades.",
+      "points": [
+        "He reads the 0.5 retracement as a sentiment boundary, not an automatic buy or sell line.",
+        "Below 0.5 the lows are nearer than the highs, which he says turns a crowd bearish by proximity.",
+        "He looks for the healthier move to start from a retrace deeper than the 0.5 level.",
+        "He says explicitly that a fib lining up with a price level is not by itself a prediction."
+      ],
+      "context": "Sep 25 2026 sentiment-map thread on the 75k pivot, extended by a Nov 1 2026 reply clarifying that his attached fib overlay placed 0.5 at 75k.",
+      "caveat": "The fib anchors - swing high, swing low and chart interval - are not given in either post, so 75k cannot be reproduced as an independent measurement; the 0.5-at-75k alignment is his own overlay. No sample or back-test supports the claim that sentiment reliably flips at or below 0.5, and the Sep 25 post is a historical source used here for its stated technique only.",
+      "reflection": "When a fib level happens to line up with a liquidity target, how do I stop the level from becoming a self-fulfilling label I trade without separate confirmation?",
+      "summary_revised_utc": "2026-11-02T21:11:23Z",
+      "sources": [
+        {
+          "id": "x:2103614153487532322",
+          "url": "https://x.com/astronomer_zero/status/2103614153487532322",
+          "published_utc": "2026-09-25T22:34:32Z"
+        },
+        {
+          "id": "x:2116832365943398858",
+          "url": "https://x.com/astronomer_zero/status/2116832365943398858",
+          "published_utc": "2026-11-01T09:58:59Z"
+        }
+      ]
+    },
+    {
+      "id": "continuation-versus-reversal-confirmation",
+      "module_id": "levels-liquidity",
+      "module_title": "Levels & Liquidity",
+      "module_order": 2,
+      "position": 4,
+      "title": "Confirm continuation by the absence of reversal signs",
+      "topic": "Market structure",
+      "summary": "After a move he checks the same reversal signatures each time: for a reversal he looks for their presence ('yes, yes, yes'), for a continuation he looks for their absence ('no, no, no'). On Oct 21 2026 he ran an explicit 'monitoring check' on the run toward 84k, reading a clean TPO and clean lows left behind as continuation evidence, and treating a rejection as a delay to the thesis rather than a problem for it.",
+      "points": [
+        "Define a fixed set of reversal cues: absorption, MMD, aggressive shorting, liquidity left behind.",
+        "Reversals: look for those cues present - 'yes, yes, yes'.",
+        "Continuation: look for their absence - 'no, no, no' (no absorption, no MMD, no aggressive shorting, ideally no liquidity left behind).",
+        "The follow-through check is the same routine each time, applied to the new leg.",
+        "On Oct 21 2026 the check was TPO cleanliness and whether significant liquidity was left behind on the way up; residual local absorption was read as a possible delay, not a reversal."
+      ],
+      "context": "Nov 2 2026 '$btc before and after 2.0' chart post describing the next-step follow-through check after a move. Extended by the Oct 21 2026 pre-84k monitoring check on the two BTC longs.",
+      "caveat": "No numeric levels are stated in either text and the chart images were not inspected, so the exact setup locations are not recorded; 'TPO looks good' and clean lows have no stated parameters, thresholds or settings.",
+      "reflection": "Do I actually check the same reversal signatures and treat their absence as continuation evidence, or do I default to a directional bias?",
+      "summary_revised_utc": "2026-11-03T11:05:10Z",
+      "sources": [
+        {
+          "id": "x:2112705962889134408",
+          "url": "https://x.com/astronomer_zero/status/2112705962889134408",
+          "published_utc": "2026-10-21T00:42:08Z"
+        },
+        {
+          "id": "x:2117405338395984070",
+          "url": "https://x.com/astronomer_zero/status/2117405338395984070",
+          "published_utc": "2026-11-02T23:55:46Z"
+        }
+      ]
+    },
+    {
+      "id": "wait-out-early-counter-trades",
+      "module_id": "levels-liquidity",
+      "module_title": "Levels & Liquidity",
+      "module_order": 2,
+      "position": 5,
+      "title": "Let the early counter-trade get liquidated first",
+      "topic": "Market structure",
+      "summary": "On Oct 29 2026 Astronomer explains why he did not short at 81k+: heavy long inflow had attracted aggressive shorts there, those shorts were too early and were being hunted, so he waited for them to be taken out before entering with the flow. He describes the prior price as a bad place to long precisely because the crowd was already long.",
+      "points": [
+        "Treat crowded early positioning as fuel that may be consumed before the move you want begins.",
+        "A good level can still be a bad entry while the crowd is already early there.",
+        "He waited for the aggressive shorts at 81k+ to be stopped out, then shorted with the flow.",
+        "Heavy long inflow at a high is read as a timing warning rather than as directional confirmation.",
+        "The later long needed its own evidence list, not just the standing 75k expectation."
+      ],
+      "context": "Oct 29 2026 BTC post explaining the short entered six hours earlier and the long taken at 79.8k afterwards.",
+      "caveat": "This is his retrospective account of a single session. He publishes no measure of the crowding, no rule for deciding when the early shorts have been purged, and no evidence beyond his own reading of price action.",
+      "reflection": "When a level looks right, how do I check whether the crowd already holds that trade and is about to be liquidated before I commit?",
+      "summary_revised_utc": "2026-11-03T10:57:44Z",
+      "sources": [
+        {
+          "id": "x:2115666659218497593",
+          "url": "https://x.com/astronomer_zero/status/2115666659218497593",
+          "published_utc": "2026-10-29T04:46:53Z"
+        }
+      ]
+    },
+    {
+      "id": "nested-ranges-project-midrange-objective",
+      "module_id": "levels-liquidity",
+      "module_title": "Levels & Liquidity",
+      "module_order": 2,
+      "position": 6,
+      "title": "Use a nested range breakdown to project the outer range's midrange",
+      "topic": "Market structure",
+      "summary": "In the Nov 3 BTC 'range construct' update Astronomer describes an hourly deviation range that broke back down inside the 60k-83k macro range, and reads that as making travel across the macro range to its midrange around 75k 'automatic/very likely'. The objective is generated by the nesting of the two ranges rather than by an extra indicator, and he states it as a minimum rather than a ceiling.",
+      "points": [
+        "Define the outer range first, then the inner range that sits inside or above it.",
+        "Read a failed deviation that returns inside the outer range as a signal for travel across that range.",
+        "Take the objective from the outer range's midrange instead of adding another indicator on top.",
+        "State the target as a minimum when the outer range still allows further travel beyond it.",
+        "Check that the same objective comes out of several chart perspectives before raising conviction."
+      ],
+      "context": "BTC, Nov 3 2026. Macro 60k-83k range with an hourly deviation range breaking back inside it; objective 75k and below, described as the level where he takes the main TP of his higher-timeframe short.",
+      "caveat": "This is a recap of a construct he had already published, not a new call. The inner hourly range's boundaries are not given in the text and the attached chart image was not inspected by us, so the nesting is his description and was not reconstructed. He himself calls the update repetitive, so the 'several perspectives' may be re-framings of one construct rather than independent evidence. No stop, size or entry is stated, and 75k is an expectation, not a timing call; whether price actually travelled there is not verified here.",
+      "reflection": "Would the midrange inference survive if you had to define the inner range's boundaries numerically before acting on it, rather than taking the nesting on trust?",
+      "summary_revised_utc": "2026-11-03T12:11:21Z",
+      "sources": [
+        {
+          "id": "x:2117588449209545097",
+          "url": "https://x.com/astronomer_zero/status/2117588449209545097",
+          "published_utc": "2026-11-03T12:03:23Z"
+        }
+      ]
+    },
+    {
+      "id": "deviation-confirmation-needs-order-flow",
+      "module_id": "levels-liquidity",
+      "module_title": "Levels & Liquidity",
+      "module_order": 2,
+      "position": 7,
+      "title": "Confirm a range deviation with the marked extreme plus local order flow",
+      "topic": "Market structure",
+      "summary": "In the Oct 7 BTC post quoted by the Nov 3 range update, Astronomer spells out his confirmation rule for a range deviation: price has to reach the specific point he marked on the chart, and local order flow has to be bearish at that point. Only then does he treat the deviation as completed and his expectation of travel toward the range midrange as well founded.",
+      "points": [
+        "Mark in advance the price where the deviation would be considered complete.",
+        "Require a second condition at that price, here local order flow, before acting on the level.",
+        "Treat reaching the level on its own as a prompt to check the second condition, not as confirmation.",
+        "State the directional expectation in advance so the confirmation has something concrete to confirm.",
+        "Once both conditions hold, treat the outer-range travel plan as better supported rather than as a new discovery."
+      ],
+      "context": "BTC, Oct 7 2026. Macro 60-83k range, a red dot on his chart marking the deviation extreme, and 75k as the midrange magnet he expected.",
+      "caveat": "The red dot's price is never stated in the post text and the image was not inspected, so the numeric trigger is unknown. 'Order flow locally is bearish' is qualitative: no indicator, threshold or chart interval is given. His reference to the 86k short is an existing position he had already shared, not a new fill, and the framework is his own working method rather than a validated general rule.",
+      "reflection": "If price reaches the marked extreme but local order flow stays neutral, what would you require instead of treating the deviation as confirmed?",
+      "summary_revised_utc": "2026-11-03T12:11:21Z",
+      "sources": [
+        {
+          "id": "x:2107801107103940810",
+          "url": "https://x.com/astronomer_zero/status/2107801107103940810",
+          "published_utc": "2026-10-07T11:51:59Z"
+        }
+      ]
+    },
+    {
+      "id": "wait-for-range-before-bottom-long",
+      "module_id": "levels-liquidity",
+      "module_title": "Levels & Liquidity",
+      "module_order": 2,
+      "position": 8,
+      "title": "Wait for a range before treating a selloff as a bottom",
+      "topic": "Market structure",
+      "summary": "Astronomer explains the 44.8k short as a post-bounce retest trade and says he expects a more durable range into FOMC, even while considering whether to keep a runner.",
+      "points": [
+        "A bounce can be followed by a retest rather than an immediate V-shaped reversal.",
+        "He takes partial profit in what he calls a stop-sensitive area.",
+        "He frames the expected range as context for trade management, not confirmation of a durable bottom."
+      ],
+      "context": "BTC 44.8k-to-43k short update after a selloff bounce.",
+      "caveat": "This is Astronomer's interpretation of one volatile period; no quantified FOMC study, exact range bounds, or validated retest rule is provided.",
+      "reflection": "What observable range acceptance or reclaim would separate a tradeable retest from a continuing selloff?",
+      "summary_revised_utc": "2026-12-05T20:28:53Z",
+      "sources": [
+        {
+          "id": "x:2121528171728441502",
+          "url": "https://x.com/astronomer_zero/status/2121528171728441502",
+          "published_utc": "2026-11-14T08:58:26Z"
+        },
+        {
+          "id": "x:2121795320757510651",
+          "url": "https://x.com/astronomer_zero/status/2121795320757510651",
+          "published_utc": "2026-11-15T02:40:00Z"
+        },
+        {
+          "id": "x:2121926494649999526",
+          "url": "https://x.com/astronomer_zero/status/2121926494649999526",
+          "published_utc": "2026-11-15T11:21:14Z"
+        },
+        {
+          "id": "x:2124224705905426734",
+          "url": "https://x.com/astronomer_zero/status/2124224705905426734",
+          "published_utc": "2026-11-21T19:33:30Z"
+        },
+        {
+          "id": "x:2124823809614389361",
+          "url": "https://x.com/astronomer_zero/status/2124823809614389361",
+          "published_utc": "2026-11-23T11:14:08Z"
+        },
+        {
+          "id": "x:2125340400168919100",
+          "url": "https://x.com/astronomer_zero/status/2125340400168919100",
+          "published_utc": "2026-11-24T21:26:52Z"
+        },
+        {
+          "id": "x:2126631592001196305",
+          "url": "https://x.com/astronomer_zero/status/2126631592001196305",
+          "published_utc": "2026-11-28T10:57:37Z"
+        },
+        {
+          "id": "x:2126849638074642442",
+          "url": "https://x.com/astronomer_zero/status/2126849638074642442",
+          "published_utc": "2026-11-29T01:24:03Z"
+        },
+        {
+          "id": "x:2129035704118473082",
+          "url": "https://x.com/astronomer_zero/status/2129035704118473082",
+          "published_utc": "2026-12-05T02:10:42Z"
+        }
+      ]
+    },
+    {
+      "id": "quantified-bounce-as-range-cue",
+      "module_id": "levels-liquidity",
+      "module_title": "Levels & Liquidity",
+      "module_order": 2,
+      "position": 9,
+      "title": "Use a quantified bounce as a conditional range cue",
+      "topic": "Market structure",
+      "summary": "Astronomer describes a 7.12% BTC bounce from a selloff low as his current quantitative separator between continued downside and price pausing into a range, rather than relying on the vague phrase 'waiting for strength'.",
+      "points": [
+        "Treat the percentage move as a context-dependent separator, not a bottom call.",
+        "A range-to-bottom thesis requires additional confluence.",
+        "He names a liquidity grab into a high-timeframe POI, correlated-asset behavior, cycle inputs and HTF OHLC as examples of extra inputs.",
+        "He says the numerical threshold should be backtested and may be revised.",
+        "In the Dec. 4 update, he applies the same 7.12% condition from a 41.7k low before calling price stable.",
+        "In the Dec. 5 reply, he again frames the 7.12% bounce as a range condition and says the wider confluence is intended to raise probability, not guarantee a bottom."
+      ],
+      "context": "BTC selloff/bounce commentary; 7.12% is Astronomer's stated current calibration, not independently validated.",
+      "caveat": "The originals supply no test sample, venue, measurement convention, or proof that 7.12% generalizes. Astronomer explicitly says the number can change and that the Dec. 5 bottom framing has no guarantee.",
+      "reflection": "What exact low-to-bounce measurement and sample would be required before treating a percentage bounce as useful in another regime?",
+      "summary_revised_utc": "2026-12-05T21:10:56Z",
+      "sources": [
+        {
+          "id": "x:2128991217568694574",
+          "url": "https://x.com/astronomer_zero/status/2128991217568694574",
+          "published_utc": "2026-12-04T23:13:55Z"
+        },
+        {
+          "id": "x:2129310280131977539",
+          "url": "https://x.com/astronomer_zero/status/2129310280131977539",
+          "published_utc": "2026-12-05T20:21:46Z"
+        },
+        {
+          "id": "x:2129319654774722770",
+          "url": "https://x.com/astronomer_zero/status/2129319654774722770",
+          "published_utc": "2026-12-05T20:59:01Z"
+        }
+      ]
+    },
+    {
+      "id": "reasonable-invalidation-and-commitment",
+      "module_id": "risk-invalidation",
+      "module_title": "Risk & Invalidation",
+      "module_order": 3,
+      "position": 1,
+      "title": "A directional thesis needs a reasonable invalidation",
+      "topic": "Risk management",
+      "summary": "Astronomer pairs his macro BTC spot thesis with a stated sub-50k invalidation, distinguishing a defined condition from open-ended bullish conviction. This is his risk framing, not proof that the level will work as a stop.",
+      "points": [
+        "State what would make the thesis wrong before treating conviction as actionable.",
+        "Match the invalidation to the intended holding period.",
+        "Separate a thesis invalidation from an exchange stop unless an actual order is stated.",
+        "Review claimed precision against contemporaneous documentation."
+      ],
+      "context": "BTC cycle-top discussion on Nov. 26, 2026, where he says his overall projections remain valid unless BTC trades below 50k.",
+      "caveat": "No size, execution mechanics, stop order or independently audited result is provided. A macro invalidation can be too broad for another participant's risk limits.",
+      "reflection": "Is the invalidation observable and proportionate to the holding period, rather than merely distant enough to preserve the thesis?",
+      "summary_revised_utc": "2026-11-27T23:37:11Z",
+      "sources": [
+        {
+          "id": "x:2105289220344668483",
+          "url": "https://x.com/astronomer_zero/status/2105289220344668483",
+          "published_utc": "2026-09-30T13:30:39Z"
+        },
+        {
+          "id": "x:2109766434767400970",
+          "url": "https://x.com/astronomer_zero/status/2109766434767400970",
+          "published_utc": "2026-10-12T22:01:30Z"
+        },
+        {
+          "id": "x:2126051405446480381",
+          "url": "https://x.com/astronomer_zero/status/2126051405446480381",
+          "published_utc": "2026-11-26T20:32:09Z"
+        }
+      ]
+    },
+    {
+      "id": "technical-stop-versus-entry-price",
+      "module_id": "risk-invalidation",
+      "module_title": "Risk & Invalidation",
+      "module_order": 3,
+      "position": 2,
+      "title": "Moving a stop to entry is a decision, not a ritual",
+      "topic": "Risk management",
+      "summary": "After reporting TP2, Astronomer suggests that someone holding a short longer could at least place a risk-free invalidation location above entry.",
+      "points": [
+        "Reassess residual risk after targets are reached.",
+        "An invalidation above entry is presented as a discretionary risk-management response to a fast move.",
+        "A generic 'risk-free' label does not specify slippage, fees, or execution risk."
+      ],
+      "context": "BTC-short TP2 commentary following a rapid move.",
+      "caveat": "No exact stop level, venue, order type, entry basis, or proof of zero risk is provided.",
+      "reflection": "Would an entry-area stop still protect the remaining thesis after fees, funding and gap/slippage risk?",
+      "summary_revised_utc": "2026-12-05T20:28:53Z",
+      "sources": [
+        {
+          "id": "x:2105905487049019499",
+          "url": "https://x.com/astronomer_zero/status/2105905487049019499",
+          "published_utc": "2026-10-02T06:19:28Z"
+        },
+        {
+          "id": "x:2129164403643949503",
+          "url": "https://x.com/astronomer_zero/status/2129164403643949503",
+          "published_utc": "2026-12-05T10:42:06Z"
+        }
+      ]
+    },
+    {
+      "id": "size-relative-to-existing-exposure",
+      "module_id": "risk-invalidation",
+      "module_title": "Risk & Invalidation",
+      "module_order": 3,
+      "position": 3,
+      "title": "Cut size when a new trade fights existing exposure",
+      "topic": "Risk management",
+      "summary": "Astronomer says a valid local BTC trade can still be sized down when timing is suboptimal or related exposure is already open, preserving flexibility without turning the idea into an all-or-nothing entry.",
+      "points": [
+        "Assess a new trade alongside exposure already on.",
+        "He used reduced size for a third lower-timeframe short while two related shorts still had runners.",
+        "He treats reduced size as a way to retain flexibility around an existing exposure stack.",
+        "A reduced-size statement is relative to an unstated baseline, not account-risk disclosure.",
+        "This is Astronomer's execution method, not a validated sizing formula."
+      ],
+      "context": "BTC lower-timeframe range-high short on Dec. 6, 2026, while he said two prior local shorts each had 30% remaining.",
+      "caveat": "The source does not give account equity, leverage, liquidation distance, the normal position size, or a reproducible exposure limit. The stated compression/range rationale is not independently validated here.",
+      "reflection": "What written portfolio-risk limit would determine when a valid lower-timeframe setup should be reduced rather than added at normal size?",
+      "summary_revised_utc": "2026-12-06T07:10:18Z",
+      "sources": [
+        {
+          "id": "x:2113575218459668563",
+          "url": "https://x.com/astronomer_zero/status/2113575218459668563",
+          "published_utc": "2026-10-23T10:16:15Z"
+        },
+        {
+          "id": "x:2115537347546935674",
+          "url": "https://x.com/astronomer_zero/status/2115537347546935674",
+          "published_utc": "2026-10-28T20:13:03Z"
+        },
+        {
+          "id": "x:2116850414654247237",
+          "url": "https://x.com/astronomer_zero/status/2116850414654247237",
+          "published_utc": "2026-11-01T11:10:42Z"
+        },
+        {
+          "id": "x:2128736373733761135",
+          "url": "https://x.com/astronomer_zero/status/2128736373733761135",
+          "published_utc": "2026-12-04T06:21:16Z"
+        },
+        {
+          "id": "x:2129179970211811424",
+          "url": "https://x.com/astronomer_zero/status/2129179970211811424",
+          "published_utc": "2026-12-05T11:43:57Z"
+        },
+        {
+          "id": "x:2129467876797202675",
+          "url": "https://x.com/astronomer_zero/status/2129467876797202675",
+          "published_utc": "2026-12-06T06:48:00Z"
+        }
+      ]
+    },
+    {
+      "id": "leverage-scales-with-confluence",
+      "module_id": "risk-invalidation",
+      "module_title": "Risk & Invalidation",
+      "module_order": 3,
+      "position": 4,
+      "title": "Size leverage to confidence, and only add on a new confluence",
+      "topic": "Risk management",
+      "summary": "Astronomer says he opened the first post-bounce BTC short with low leverage because volatility was high and the thesis was only that price might retest rather than V-shape.",
+      "points": [
+        "High volatility is a reason to constrain leverage in his framework.",
+        "A retest premise is not the same as certainty about continuation.",
+        "Keep the stated rationale separate from independent validation."
+      ],
+      "context": "Initial 44.8k BTC short after the stated 7.12% bounce.",
+      "caveat": "No leverage number, stop, account-risk budget, or volatility metric is disclosed.",
+      "reflection": "What objective volatility or invalidation-distance rule would convert 'low leverage' into a reproducible risk limit?",
+      "summary_revised_utc": "2026-12-05T20:28:53Z",
+      "sources": [
+        {
+          "id": "x:2113774957117522335",
+          "url": "https://x.com/astronomer_zero/status/2113774957117522335",
+          "published_utc": "2026-10-23T23:29:56Z"
+        },
+        {
+          "id": "x:2128992616318648546",
+          "url": "https://x.com/astronomer_zero/status/2128992616318648546",
+          "published_utc": "2026-12-04T23:19:29Z"
+        }
+      ]
+    },
+    {
+      "id": "bias-expiry-level-precommit",
+      "module_id": "risk-invalidation",
+      "module_title": "Risk & Invalidation",
+      "module_order": 3,
+      "position": 5,
+      "title": "Pre-commit the price at which a bias expires",
+      "topic": "Risk management",
+      "summary": "Astronomer attaches a price condition to an entire directional bias, not only to a position. On Nov 7 2026, with the months-long 75k short objective reached, he presents the rule as already fixed - 'as soon as 75k is taken out, I am no longer bearish' - and argues that because he sticks strictly to his rules, a cleared target ends the bearish case instead of being extended toward a lower objective. He then separates retiring the bias from acting on it: the next steps are described as allowed to be executed, not as executed. The stated purpose is to stop a hit target from being renegotiated into a new downside target at the moment the campaign pays.",
+      "points": [
+        "State the price at which the whole directional bias - not just the trade - stops applying.",
+        "Fix that condition in advance so it is not renegotiated at the moment of maximum P&L or emotion.",
+        "On Nov 7 2026 he retired the bearish bias as soon as his pre-stated 75k level printed, rather than arguing for more downside.",
+        "Keeping bias change separate from execution: the cleared level unlocked the next steps, it did not fill them.",
+        "The rule works against target-extension, which is the common failure mode after a long campaign finally pays.",
+        "Note the cost of the rule: an early stop of the bias can miss continuation, and he says nothing here about how that trade-off is measured."
+      ],
+      "context": "BTC high-timeframe short campaign toward 75k, Nov 7 2026, after shorting from roughly 86k+ and reporting 75k reached; the follow-on steps (close the main chunk, spot buy 3, big long exposure) are listed as pending.",
+      "caveat": "Self-reported process. The rule is restated after the level printed, so the ledger cannot show it was written before price approached it, even though he calls it pre-existing and simple. 75k was already his published months-long target, so target and bias switch coincide, and no stop, size or account record is given. Nothing here tests whether retiring a bias at the objective improves results versus holding a runner.",
+      "reflection": "If the same price is both your profit target and the level that invalidates your bias, what written evidence would convince you the rule existed before the target printed?",
+      "summary_revised_utc": "2026-11-07T22:28:39Z",
+      "sources": [
+        {
+          "id": "x:2118910424783687823",
+          "url": "https://x.com/astronomer_zero/status/2118910424783687823",
+          "published_utc": "2026-11-07T03:36:27Z"
+        },
+        {
+          "id": "x:2119189476463485072",
+          "url": "https://x.com/astronomer_zero/status/2119189476463485072",
+          "published_utc": "2026-11-07T22:05:18Z"
+        }
+      ]
+    },
+    {
+      "id": "confirmation-weight-increases-with-structural-risk",
+      "module_id": "risk-invalidation",
+      "module_title": "Risk & Invalidation",
+      "module_order": 3,
+      "position": 6,
+      "title": "Increase confirmation demands when the structural risk changes",
+      "topic": "Risk management",
+      "summary": "Astronomer says his final macro allocation should require a convincing reaction and momentum confirmation rather than an anticipated local bounce, because the downside scenario has become structurally more consequential. In his follow-up, a positive first touch of deep demand is a sign of strength rather than proof of a bottom. In this later post, he adds that he would wait for a 40k-or-lower area rather than FOMO at 47k/50k, but would consider adding higher only if his confirmation metrics align.",
+      "points": [
+        "He distinguishes an attractive valuation from a confirmed macro bottom.",
+        "He is willing to sacrifice entry quality for confirmation on the final allocation.",
+        "He says confirmation deserves more weight later in a move and cycle.",
+        "A first reaction from demand is a sign of strength, not necessarily the bottom.",
+        "If the preferred price never arrives, he would only consider a higher entry with aligned confirmation metrics.",
+        "This is his execution framework, not a validated universal rule."
+      ],
+      "context": "BTC macro Plan 2.0 after his Plan 1.0 invalidation; the follow-up discusses a first unspecified deep-demand-zone touch and a conditional 60k-region reassessment. The later post reiterates a conditional fourth spot buy near/below 40k rather than an immediate 47k/50k purchase.",
+      "caveat": "The proposed confirmation characteristics are qualitative and none of the sources supplies a reproducible macro range or confirmation test. This records Astronomer's stated method, not proof that it improves returns.",
+      "reflection": "What observable, pre-defined conditions would distinguish a genuine structural response from an ordinary bounce in your own framework?",
+      "summary_revised_utc": "2026-12-08T07:02:01Z",
+      "sources": [
+        {
+          "id": "x:2129153673427366324",
+          "url": "https://x.com/astronomer_zero/status/2129153673427366324",
+          "published_utc": "2026-12-05T09:59:28Z"
+        },
+        {
+          "id": "x:2129560003598237780",
+          "url": "https://x.com/astronomer_zero/status/2129560003598237780",
+          "published_utc": "2026-12-06T12:54:04Z"
+        },
+        {
+          "id": "x:2130194088159023397",
+          "url": "https://x.com/astronomer_zero/status/2130194088159023397",
+          "published_utc": "2026-12-08T06:53:42Z"
+        }
+      ]
+    },
+    {
+      "id": "exit-on-new-evidence-before-invalidation",
+      "module_id": "risk-invalidation",
+      "module_title": "Risk & Invalidation",
+      "module_order": 3,
+      "position": 7,
+      "title": "New evidence can justify an exit before a planned invalidation",
+      "topic": "Risk management",
+      "summary": "Astronomer describes exiting a BTC short before its charted invalidation when he read high delta and volume as a convincing push and saw a local ETH MMD break. This records his stated discretionary management approach, not a validated rule.",
+      "points": [
+        "Keep the planned invalidation distinct from the actual exit decision.",
+        "He treated high delta and volume as evidence of a strong opposing push.",
+        "He also cited a local ETH MMD break as cross-market context.",
+        "The early exit did not close his separate Short I and II remainders."
+      ],
+      "context": "BTC lower-timeframe short management on 6 December 2026; the precise invalidation and indicator definitions were chart-only or unstated.",
+      "caveat": "This is Astronomer's discretionary interpretation. The post gives no reproducible delta threshold, volume baseline, MMD definition, timeframe, or proof that exiting early improved results.",
+      "reflection": "What pre-defined and independently observable evidence would justify reducing or exiting before a planned invalidation without turning discretion into hindsight?",
+      "summary_revised_utc": "2026-12-06T10:08:37Z",
+      "sources": [
+        {
+          "id": "x:2129515618848416141",
+          "url": "https://x.com/astronomer_zero/status/2129515618848416141",
+          "published_utc": "2026-12-06T09:57:42Z"
+        }
+      ]
+    },
+    {
+      "id": "smaller-size-and-exit-tradeoff",
+      "module_id": "risk-invalidation",
+      "module_title": "Risk & Invalidation",
+      "module_order": 3,
+      "position": 8,
+      "title": "Smaller size changes the profit-taking tradeoff",
+      "topic": "Risk management",
+      "summary": "He links lower commitment for weaker or countertrend setups with allowing more room for price movement, while recognizing that size and the exit structure are connected decisions.",
+      "points": [
+        "Size and exit structure are linked decisions.",
+        "Lower commitment can provide more room for a trade to move, but does not remove loss risk.",
+        "The same final target can produce different total results depending on partial exits.",
+        "An initial plan can change before the target as price action develops."
+      ],
+      "context": "On October 14 he described using 1.3x account leverage for a BTC countertrend long rather than his stated normal 2–3x range, while retaining a separate short runner; the example does not disclose account size or trade quantity.",
+      "caveat": "His leverage example is not a recommended position size, and account leverage is not a complete risk measure without stop distance, instruments, costs and account context. Delaying partial profits increases dependence on the remaining trade outcome.",
+      "reflection": "Does my smaller position actually have a defined loss limit and exit plan, or am I using size reduction to avoid making an exit decision?",
+      "summary_revised_utc": "2026-10-19T03:26:15Z",
+      "sources": [
+        {
+          "id": "x:2110362636802261104",
+          "url": "https://x.com/astronomer_zero/status/2110362636802261104",
+          "published_utc": "2026-10-14T13:30:35Z"
+        },
+        {
+          "id": "x:2110641309031743579",
+          "url": "https://x.com/astronomer_zero/status/2110641309031743579",
+          "published_utc": "2026-10-15T07:57:56Z"
+        }
+      ]
+    },
+    {
+      "id": "revise-stated-management-rule",
+      "module_id": "risk-invalidation",
+      "module_title": "Risk & Invalidation",
+      "module_order": 3,
+      "position": 9,
+      "title": "Revising a stated management rule is not moving the goalposts",
+      "topic": "Risk management",
+      "summary": "Astronomer had said publicly that he would not take partials on the higher-timeframe shorts, then took one at roughly 3,000 points and said openly that he had changed his mind toward 'a more healthy perspective'. He kept the directional thesis intact while changing the management rule, named the earlier plan he was departing from, and set out both what the partial costs and what it buys.",
+      "points": [
+        "He opened by restating the earlier, opposite plan: he had hinted he would not partial because he expected a full breakdown.",
+        "He named the change as a change of mind toward 'a more healthy perspective' rather than presenting it as if it had always been the plan.",
+        "The directional view was unchanged: he still 'absolutely' expected lower and restated the next partial zones at 80/81k and the final zone at 75k.",
+        "He priced the revision explicitly - taking a partial early reduces the payout by the time 75k is reached.",
+        "He justified the timing with concrete local evidence (an SFP, ETH MMD, a range idea) plus the opportunity cost of waiting for the full target.",
+        "He flagged that the position was short against a bullish macro trend, which he treated as a reason for extra caution."
+      ],
+      "context": "BTC high-timeframe shorts, Sep 29 2026: about 3,000 points of a stated ~11,000-point objective (his own 'just under 30% of the way there') banked as a first partial, with the next partial zones at 80/81k and the final zone at 75k.",
+      "caveat": "The revision is self-narrated, so the honest reading is ambiguous: changing a published rule at a price inflection can be genuine risk management or post-hoc rationalisation, and only the reasoning in the post is available. Size, entry, quantity and fees are not given, so the cost of the partial cannot be computed, and 'just under 30% of the way' is his arithmetic on points, not a measured return.",
+      "reflection": "If I break a rule I announced in advance, is the reason checkable against evidence that existed before the inflection, or does it only look sound after the fact?",
+      "summary_revised_utc": "2026-11-03T11:05:10Z",
+      "sources": [
+        {
+          "id": "x:2104777311648149798",
+          "url": "https://x.com/astronomer_zero/status/2104777311648149798",
+          "published_utc": "2026-09-29T03:36:30Z"
+        }
+      ]
+    },
+    {
+      "id": "slow-entry-slow-exit",
+      "module_id": "execution-partials",
+      "module_title": "Execution & Partials",
+      "module_order": 4,
+      "position": 1,
+      "title": "Match the exit plan to how the position is built",
+      "topic": "Execution",
+      "summary": "Astronomer describes a patient, staged approach as 'slow in, slow out': after a first short entry he takes no partial yet rather than forcing a rapid exit, and on Oct 25 2026 he reports adding one ask from a pre-announced series on top of short exposure already built, as the plan confirmed. Entry and exit are both treated as sequences spread over time rather than single events.",
+      "points": [
+        "Distinguish a first entry from a completed position plan.",
+        "Predefine whether partial exits are appropriate at the current stage.",
+        "Build additions as a series announced in advance, one increment at a time.",
+        "On Oct 25 2026 the add was one ask in that series, on top of existing exposure, not a reaction to an unplanned signal.",
+        "Patience is an execution choice, not proof the trade will work."
+      ],
+      "context": "BTC short update after a reported first-entry rejection and roughly 600-point favourable move; extended by the Oct 25 2026 add into new lows during a 'fade the bounce' plan.",
+      "caveat": "No full entry, stop, exit framework or quantities are supplied, and the claimed point moves are not audited. 'Slow in, slow out' is his preference, not a tested schedule.",
+      "reflection": "What objective condition would turn a patient hold or a staged add into a partial exit or an invalidation?",
+      "summary_revised_utc": "2026-11-03T10:57:44Z",
+      "sources": [
+        {
+          "id": "x:2108537436636860897",
+          "url": "https://x.com/astronomer_zero/status/2108537436636860897",
+          "published_utc": "2026-10-09T12:37:54Z"
+        },
+        {
+          "id": "x:2108552685918298268",
+          "url": "https://x.com/astronomer_zero/status/2108552685918298268",
+          "published_utc": "2026-10-09T13:38:29Z"
+        },
+        {
+          "id": "x:2114234601413755139",
+          "url": "https://x.com/astronomer_zero/status/2114234601413755139",
+          "published_utc": "2026-10-25T05:56:24Z"
+        }
+      ]
+    },
+    {
+      "id": "missed-add-is-not-a-fill",
+      "module_id": "execution-partials",
+      "module_title": "Execution & Partials",
+      "module_order": 4,
+      "position": 2,
+      "title": "A missed addition calls for reassessment, not a fictional fill",
+      "topic": "Execution",
+      "summary": "After missing a second short entry, he kept the record at one entry and adapted the planned profit-taking to that smaller position.",
+      "points": [
+        "Separate an execution imperfection from a broken thesis.",
+        "Recalculate the plan using actual entries and exposure.",
+        "A missed level alone is not a reason to rush an addition."
+      ],
+      "context": "His October 12 update explicitly says the second entry was missed; he still planned a larger first partial exit on the single-entry position.",
+      "caveat": "Whether to wait, add, or exit depends on the setup. The lesson is accurate accounting and deliberate reassessment, not an instruction to hold every missed-entry trade.",
+      "reflection": "If I miss an add, what changes in my risk and exit plan—and what stays valid?",
+      "summary_revised_utc": "2026-10-19T03:13:35Z",
+      "sources": [
+        {
+          "id": "x:2109621335249100922",
+          "url": "https://x.com/astronomer_zero/status/2109621335249100922",
+          "published_utc": "2026-10-12T12:24:55Z"
+        }
+      ]
+    },
+    {
+      "id": "partial-profits-and-residual-risk",
+      "module_id": "execution-partials",
+      "module_title": "Execution & Partials",
+      "module_order": 4,
+      "position": 3,
+      "title": "Evaluate partial profits together with the remaining risk",
+      "topic": "Risk management",
+      "summary": "Astronomer reports two take-profits on each of two local BTC shorts, with 30% of each campaign still running, while distinguishing those local trades from a very-low-price macro thesis.",
+      "points": [
+        "Record what remains on the original campaign basis after partials.",
+        "Do not treat a local runner as proof of an extreme macro forecast.",
+        "A stated win count is not an audited performance statistic."
+      ],
+      "context": "Two local BTC-short campaigns; the author reports 30% remaining on each after two TPs.",
+      "caveat": "The original does not give original size, individual TP portions, executions, fees, or verified outcomes.",
+      "reflection": "What downside objective and invalidation would justify retaining a 30% runner once the first two targets are already realized?",
+      "summary_revised_utc": "2026-12-05T20:28:53Z",
+      "sources": [
+        {
+          "id": "x:2095874131288093115",
+          "url": "https://x.com/astronomer_zero/status/2095874131288093115",
+          "published_utc": "2026-09-04T13:58:27Z"
+        },
+        {
+          "id": "x:2096241061186437388",
+          "url": "https://x.com/astronomer_zero/status/2096241061186437388",
+          "published_utc": "2026-09-05T14:16:29Z"
+        },
+        {
+          "id": "x:2098423831539114177",
+          "url": "https://x.com/astronomer_zero/status/2098423831539114177",
+          "published_utc": "2026-09-11T14:50:02Z"
+        },
+        {
+          "id": "x:2098509207616250046",
+          "url": "https://x.com/astronomer_zero/status/2098509207616250046",
+          "published_utc": "2026-09-11T20:29:18Z"
+        },
+        {
+          "id": "x:2099736440037097691",
+          "url": "https://x.com/astronomer_zero/status/2099736440037097691",
+          "published_utc": "2026-09-15T05:45:53Z"
+        },
+        {
+          "id": "x:2099968384540758194",
+          "url": "https://x.com/astronomer_zero/status/2099968384540758194",
+          "published_utc": "2026-09-15T21:07:33Z"
+        },
+        {
+          "id": "x:2115633202123653225",
+          "url": "https://x.com/astronomer_zero/status/2115633202123653225",
+          "published_utc": "2026-10-29T02:33:56Z"
+        },
+        {
+          "id": "x:2115905371789554095",
+          "url": "https://x.com/astronomer_zero/status/2115905371789554095",
+          "published_utc": "2026-10-29T20:35:26Z"
+        },
+        {
+          "id": "x:2128682078053278205",
+          "url": "https://x.com/astronomer_zero/status/2128682078053278205",
+          "published_utc": "2026-12-04T02:45:31Z"
+        },
+        {
+          "id": "x:2129193457076093297",
+          "url": "https://x.com/astronomer_zero/status/2129193457076093297",
+          "published_utc": "2026-12-05T12:37:33Z"
+        }
+      ]
+    },
+    {
+      "id": "partial-profit-breakeven-formula",
+      "module_id": "execution-partials",
+      "module_title": "Execution & Partials",
+      "module_order": 4,
+      "position": 4,
+      "title": "Understand the assumptions behind his partial-profit formula",
+      "topic": "Risk management",
+      "summary": "Astronomer illustrates that the realised contribution of a partial can be expressed as the portion closed multiplied by the trade's realised R multiple; this is his position-management arithmetic, not a universal outcome guarantee.",
+      "points": [
+        "He held 40% of an hourly BTC short into his 80.5k area.",
+        "He reported closing a further 15% while describing the trade as above 10R.",
+        "His stated arithmetic was 10R multiplied by 15% = 1.5R locked in.",
+        "He kept a residual runner because his separate downside thesis still pointed toward 75k or lower.",
+        "The calculation depends on the original risk definition and whether the reported R multiple is measured consistently."
+      ],
+      "context": "BTC hourly-short update at a stated 80.5k target area; he described several independent short runners and a separate daily short.",
+      "caveat": "This is Astronomer's claimed execution framework and self-reported R multiple. It does not verify fills, fees, slippage, or the remaining campaigns' risk.",
+      "reflection": "What risk unit, exit basis, and residual exposure would need to be documented before applying this partial-profit arithmetic to another position?",
+      "summary_revised_utc": "2026-10-19T03:45:54Z",
+      "sources": [
+        {
+          "id": "x:2105905487049019499",
+          "url": "https://x.com/astronomer_zero/status/2105905487049019499",
+          "published_utc": "2026-10-02T06:19:28Z"
+        },
+        {
+          "id": "x:2108347927601328565",
+          "url": "https://x.com/astronomer_zero/status/2108347927601328565",
+          "published_utc": "2026-10-09T00:04:51Z"
+        },
+        {
+          "id": "x:2110729634702852415",
+          "url": "https://x.com/astronomer_zero/status/2110729634702852415",
+          "published_utc": "2026-10-15T13:48:55Z"
+        }
+      ]
+    },
+    {
+      "id": "execution-over-perfect-targets",
+      "module_id": "execution-partials",
+      "module_title": "Execution & Partials",
+      "module_order": 4,
+      "position": 5,
+      "title": "A planned target does not require an all-or-nothing exit",
+      "topic": "Execution",
+      "summary": "Astronomer uses the final-trap short as an example of taking a first partial before the stated 75k objective rather than treating the target as an all-or-nothing outcome.",
+      "points": [
+        "He reported a first take-profit while BTC was below 77k.",
+        "He stated that 40% of the short had been closed so far.",
+        "He kept 75k as the next stated objective.",
+        "His stated rule was to take profit along the way and pay yourself."
+      ],
+      "context": "BTC final-trap short: he says the 80k+ entry was announced about 19 hours earlier and, at 76.9k, reports a first TP and 40% closed while retaining 75k as the next target.",
+      "caveat": "This records Astronomer's self-described execution approach and claimed trade status, not an independently audited rule or fill. The post does not state the exact fill price, position size, stop, or the conditions for every partial.",
+      "reflection": "Before a target is reached, what objective rule would determine whether a partial reduces risk without turning the plan into discretionary hindsight?",
+      "summary_revised_utc": "2026-11-08T06:27:33Z",
+      "sources": [
+        {
+          "id": "x:2111919048619614571",
+          "url": "https://x.com/astronomer_zero/status/2111919048619614571",
+          "published_utc": "2026-10-18T20:35:13Z"
+        },
+        {
+          "id": "x:2111969134628216940",
+          "url": "https://x.com/astronomer_zero/status/2111969134628216940",
+          "published_utc": "2026-10-18T23:54:14Z"
+        },
+        {
+          "id": "x:2118383556577931288",
+          "url": "https://x.com/astronomer_zero/status/2118383556577931288",
+          "published_utc": "2026-11-05T16:42:52Z"
+        }
+      ]
+    },
+    {
+      "id": "aligned-not-perfect-execution",
+      "module_id": "execution-partials",
+      "module_title": "Execution & Partials",
+      "module_order": 4,
+      "position": 6,
+      "title": "Aim for coherent execution rather than a perfect screenshot",
+      "topic": "Execution",
+      "summary": "He distinguishes having a plan, executing it poorly, executing it coherently, and achieving an idealized perfect fill. His stated aim is coherence rather than perfection.",
+      "points": [
+        "Compare actual actions with the original plan.",
+        "Consider order size and partial fills when judging an apparently exact entry.",
+        "A chart touching a price is not proof an entire order filled there."
+      ],
+      "context": "His September 5 teaching post uses a hypothetical large limit order to explain why perfect chart-level execution may not be achievable.",
+      "caveat": "The example is illustrative, not a claim about a specific verified exchange fill.",
+      "reflection": "Would this trade still look well executed if I used actual fills and costs instead of chart extremes?",
+      "summary_revised_utc": "2026-10-19T03:13:35Z",
+      "sources": [
+        {
+          "id": "x:2096241061186437388",
+          "url": "https://x.com/astronomer_zero/status/2096241061186437388",
+          "published_utc": "2026-09-05T14:16:29Z"
+        }
+      ]
+    },
+    {
+      "id": "time-based-target-execution",
+      "module_id": "execution-partials",
+      "module_title": "Execution & Partials",
+      "module_order": 4,
+      "position": 7,
+      "title": "A target can use time as well as price",
+      "topic": "Execution",
+      "summary": "Astronomer described a planned manual BTC profit-taking decision around 83.9k using H12 closes, rather than leaving a resting limit order at the displayed price.",
+      "points": [
+        "A stated price target can be a decision zone rather than an automatic order.",
+        "He proposes using H12 closes as part of the exit timing assessment.",
+        "A plan to exit manually is not an executed fill."
+      ],
+      "context": "On October 16, after describing an 80k BTC long, he said the next TP was near 83.9k and would likely be managed manually using H12 closes.",
+      "caveat": "The post does not specify the precise H12 rule, stop, order size, or whether the manual exit was later executed; time-based discretion can also introduce inconsistency.",
+      "reflection": "What exact time-and-price condition would I need to define before calling a manual target rule testable?",
+      "summary_revised_utc": "2026-10-19T03:19:29Z",
+      "sources": [
+        {
+          "id": "x:2111063199391044018",
+          "url": "https://x.com/astronomer_zero/status/2111063199391044018",
+          "published_utc": "2026-10-16T11:54:23Z"
+        }
+      ]
+    },
+    {
+      "id": "instrument-reference-for-targets",
+      "module_id": "execution-partials",
+      "module_title": "Execution & Partials",
+      "module_order": 4,
+      "position": 8,
+      "title": "Decide which instrument's print satisfies a target",
+      "topic": "Execution",
+      "summary": "At the 84k target he notes that Binance spot/perp was still slightly short of the level while the CME equivalent had already printed it, and treats CME as the reference - closing the majority of both longs rather than holding for another ~40 dollars. The teaching is that a target is a condition on a specified market; once that market satisfies it, waiting for a second venue to tag the same number is discretionary greed rather than a better exit.",
+      "points": [
+        "Name the venue or instrument whose price decides whether a target is hit.",
+        "CME was treated as the governing reference here; Binance lagging by tens of dollars was not treated as an unmet target.",
+        "Deciding this in advance prevents holding a winner for a residual few dollars.",
+        "The same logic means an exit can be justified even when one chart's print never quite reaches the level.",
+        "Take the majority off at the referenced target rather than demanding the exact tick."
+      ],
+      "context": "Oct 21 2026, 84k master target reached on the long campaigns; CME equivalent already printed while Binance was close but not exact.",
+      "caveat": "His Binance-versus-CME price comparison is stated in text, not independently verified here, and no exact fill prices were published. Which instrument should govern is a convention he chose, not an established rule; CME and spot can gap for their own reasons.",
+      "reflection": "Before my next target exit, can I state which market's print counts - and would that rule have changed my last exit?",
+      "summary_revised_utc": "2026-11-02T17:30:05Z",
+      "sources": [
+        {
+          "id": "x:2112901384643502087",
+          "url": "https://x.com/astronomer_zero/status/2112901384643502087",
+          "published_utc": "2026-10-21T13:38:40Z"
+        }
+      ]
+    },
+    {
+      "id": "exit-lowest-entry-layer-first",
+      "module_id": "execution-partials",
+      "module_title": "Execution & Partials",
+      "module_order": 4,
+      "position": 9,
+      "title": "Close layered entries lowest-entry first",
+      "topic": "Execution",
+      "summary": "Astronomer says that, when reducing a layered short book during the payout phase, he closes the position with the most vulnerable (lowest) entry first. In this example he closes the separately tracked 80.1k short before the higher-entry 85/86k runners.",
+      "points": [
+        "Keep concurrent entries identifiable rather than treating a layered book as one average trade.",
+        "Rank exits by the entry that is most exposed to a reversal, according to the stated plan.",
+        "Closing one campaign does not establish that higher-entry campaigns were also reduced."
+      ],
+      "context": "BTC short-management update; Astronomer says the 80.1k final-trap short was closed at his stated 73.5k location while he still held two 86/85k swing shorts and a daily 86k short. No quantities, venue fills, or general performance evidence are supplied.",
+      "caveat": "This is Astronomer's disclosed management preference in a specific layered short sequence, not a validated universal exit rule. The post's stated R multiples and timing are self-reported and not independently audited.",
+      "reflection": "When several entries share a directional thesis, what evidence would justify prioritizing one campaign's exit without silently merging their risk and size?",
+      "summary_revised_utc": "2026-11-10T22:30:45Z",
+      "sources": [
+        {
+          "id": "x:2115911022615933159",
+          "url": "https://x.com/astronomer_zero/status/2115911022615933159",
+          "published_utc": "2026-10-29T20:57:54Z"
+        },
+        {
+          "id": "x:2120107296860852693",
+          "url": "https://x.com/astronomer_zero/status/2120107296860852693",
+          "published_utc": "2026-11-10T10:52:23Z"
+        },
+        {
+          "id": "x:2120227472205857128",
+          "url": "https://x.com/astronomer_zero/status/2120227472205857128",
+          "published_utc": "2026-11-10T18:49:55Z"
+        },
+        {
+          "id": "x:2120279596532957491",
+          "url": "https://x.com/astronomer_zero/status/2120279596532957491",
+          "published_utc": "2026-11-10T22:17:03Z"
+        }
+      ]
+    },
+    {
+      "id": "contingency-plan-b-for-unreached-target",
+      "module_id": "execution-partials",
+      "module_title": "Execution & Partials",
+      "module_order": 4,
+      "position": 10,
+      "title": "Pre-commit a contingency when the target may not arrive",
+      "topic": "Execution",
+      "summary": "In his Sep 22 2026 roadmap Astronomer paired the 75k expectation with a named Plan B: if the level does not come, say before price breaks above 100k, he would instead look for a macro range of similar size to the prior weekly range and operate positions out of that. He also pre-framed a strong move higher as an acceptable outcome rather than a failure, because most of the remaining allocation was planned for spot.",
+      "points": [
+        "Write the alternative before the primary target fails, not after.",
+        "Define the condition that switches plans - here, no 75k before a break above 100k.",
+        "Specify what the alternative will use for structure: a forming macro range of comparable size to the prior weekly range.",
+        "Pre-accept the scenario where the plan does not trigger; he notes the higher-price outcome still works for the unspent spot allocation.",
+        "Treat an unreached target as a scenario, not proof the thesis was wrong, so it never forces a late entry."
+      ],
+      "context": "BTC 75k roadmap post of Sep 22 2026, with Plan A (continue alt longs while topping signs are absent) and Plan B (an equal-size macro range if 75k never arrives).",
+      "caveat": "These are stated intentions and none of it is described as executed. 'Equal size as prior weekly range' has no numeric bounds and the 100k switch condition is loose, so the rule is not mechanically testable. Nothing in the post fixes a deadline for abandoning Plan A.",
+      "reflection": "What exactly would make me abandon the primary target, and have I written the alternative down before I am under pressure to act?",
+      "summary_revised_utc": "2026-11-03T11:05:10Z",
+      "sources": [
+        {
+          "id": "x:2102193031420231847",
+          "url": "https://x.com/astronomer_zero/status/2102193031420231847",
+          "published_utc": "2026-09-22T00:27:30Z"
+        }
+      ]
+    },
+    {
+      "id": "pre-place-exit-orders-before-absence",
+      "module_id": "execution-partials",
+      "module_title": "Execution & Partials",
+      "module_order": 4,
+      "position": 11,
+      "title": "Turn a chosen exit level into a resting order when you cannot watch",
+      "topic": "Execution",
+      "summary": "Astronomer says he set matching take-profit limits on a second short to handle a fast move, and later says he keeps a farther hard-stop invalidation when he may be offline. These are his stated execution safeguards, not proof that any particular exit framework is generally optimal.",
+      "points": [
+        "Choose and set exit instructions before a fast move removes time to react.",
+        "The second trade can reuse an existing exit framework only when its own risk context is intentionally aligned.",
+        "When monitoring may be interrupted, Astronomer says he retains a farther hard-stop invalidation as a backstop."
+      ],
+      "context": "BTC short-management posts: matched TP limits in a second-short reply, then a half-size reshort while the author expected to be offline briefly.",
+      "caveat": "The exact TP prices, stop price, order type, fill status, and risk sizing are absent. This is Astronomer's stated practice; copying targets or stop distance is not universally appropriate.",
+      "reflection": "What trade-specific conditions would need to be defined before relying on a resting exit or hard backstop during an absence?",
+      "summary_revised_utc": "2026-12-06T13:47:37Z",
+      "sources": [
+        {
+          "id": "x:2118556796982116620",
+          "url": "https://x.com/astronomer_zero/status/2118556796982116620",
+          "published_utc": "2026-11-06T04:11:15Z"
+        },
+        {
+          "id": "x:2129181620511113605",
+          "url": "https://x.com/astronomer_zero/status/2129181620511113605",
+          "published_utc": "2026-12-05T11:50:31Z"
+        },
+        {
+          "id": "x:2129572064734625801",
+          "url": "https://x.com/astronomer_zero/status/2129572064734625801",
+          "published_utc": "2026-12-06T13:42:00Z"
+        }
+      ]
+    },
+    {
+      "id": "staged-bottom-positioning",
+      "module_id": "execution-partials",
+      "module_title": "Execution & Partials",
+      "module_order": 4,
+      "position": 12,
+      "title": "Use staged positioning when a bottom thesis remains uncertain",
+      "topic": "Execution",
+      "summary": "Astronomer describes a staged bottoming approach: first observe a reaction at higher-timeframe confluence, then seek evidence of a daily bounce, and only later assess whether a monthly bottom is forming; in a separate example he describes initial, retest, and confirmation purchases with lower size while volatility is elevated.",
+      "points": [
+        "He separates an hourly reaction from a daily bounce and a monthly bottom.",
+        "He says a reaction alone is not a bounce, and a bounce alone is not a bottom.",
+        "He advises monitoring one timeframe below the higher-timeframe confluence rather than fishing for a bottom.",
+        "He separately describes initial, retest, and confirmation purchases as distinct stages.",
+        "The framework allows for reassessment if the thesis fails."
+      ],
+      "context": "BTC commentary around the August 2024 low, plus Astronomer's separate 52.3k second-long example with an approximate 50k invalidation reference.",
+      "caveat": "The posts do not define objective reaction, bounce, or confirmation thresholds, step allocations, or stop execution. This is attributed methodology, not evidence that a bottom or a staged approach will succeed.",
+      "reflection": "What objective evidence would distinguish a reaction from a tradeable bounce before adding the next stage?",
+      "summary_revised_utc": "2026-12-05T23:06:49Z",
+      "sources": [
+        {
+          "id": "x:2128430259037163712",
+          "url": "https://x.com/astronomer_zero/status/2128430259037163712",
+          "published_utc": "2026-12-03T10:04:52Z"
+        },
+        {
+          "id": "x:2128931219635380460",
+          "url": "https://x.com/astronomer_zero/status/2128931219635380460",
+          "published_utc": "2026-12-04T19:15:31Z"
+        }
+      ]
+    },
+    {
+      "id": "reassess-after-a-loss",
+      "module_id": "psychology-review",
+      "module_title": "Psychology & Review",
+      "module_order": 5,
+      "position": 1,
+      "title": "After a stop-out, reassess the reasons one by one",
+      "topic": "Psychology",
+      "summary": "Astronomer says he accepted an invalidated BTC short before the stated higher-timeframe invalidation and emphasizes accepting and disclosing the loss rather than concealing it.",
+      "points": [
+        "A thesis can be exited before its final invalidation if the trader reassesses it.",
+        "He treats accepting a loss as part of execution rather than a failure to hide.",
+        "He separates the losing fourth short from the prior successful examples.",
+        "His stated next step is to move on rather than force a recovery trade."
+      ],
+      "context": "BTC swing-short update; he reported taking the loss early while expecting 82.8k could still trade.",
+      "caveat": "This is his account of a discretionary decision; the original setup, risk size, and exact exit are not supplied, so it cannot establish an optimal early-exit rule.",
+      "reflection": "What documented change in evidence would justify an early exit before the original invalidation, rather than an emotional response to drawdown?",
+      "summary_revised_utc": "2026-10-19T04:03:26Z",
+      "sources": [
+        {
+          "id": "x:2101954173885616471",
+          "url": "https://x.com/astronomer_zero/status/2101954173885616471",
+          "published_utc": "2026-09-21T08:38:22Z"
+        },
+        {
+          "id": "x:2110487175850754349",
+          "url": "https://x.com/astronomer_zero/status/2110487175850754349",
+          "published_utc": "2026-10-14T21:45:28Z"
+        },
+        {
+          "id": "x:2110641309031743579",
+          "url": "https://x.com/astronomer_zero/status/2110641309031743579",
+          "published_utc": "2026-10-15T07:57:56Z"
+        },
+        {
+          "id": "x:2111004402014474688",
+          "url": "https://x.com/astronomer_zero/status/2111004402014474688",
+          "published_utc": "2026-10-16T08:00:44Z"
+        }
+      ]
+    },
+    {
+      "id": "review-wins-as-well-as-losses",
+      "module_id": "psychology-review",
+      "module_title": "Psychology & Review",
+      "module_order": 5,
+      "position": 2,
+      "title": "Review the process behind wins as well as losses",
+      "topic": "Research process",
+      "summary": "Astronomer uses a winning-trade retrospective to examine preparation, timing, alternatives and execution decisions rather than only celebrating the outcome.",
+      "points": [
+        "Reconstruct the sequence from contemporaneous posts.",
+        "Identify what was knowable at the time, not just what looks obvious afterward.",
+        "Look for decisions that can be repeated, including adjustments after imperfect entries."
+      ],
+      "context": "The 80k long retrospective links the earlier decision posts and discusses the attempts before the profitable entry.",
+      "caveat": "A selected winning example is not a strategy backtest. Losing and missed trades are also needed to evaluate repeatability.",
+      "reflection": "Which decision would I repeat if I did not know how the trade ended?",
+      "summary_revised_utc": "2026-10-19T03:13:35Z",
+      "sources": [
+        {
+          "id": "x:2111004402014474688",
+          "url": "https://x.com/astronomer_zero/status/2111004402014474688",
+          "published_utc": "2026-10-16T08:00:44Z"
+        }
+      ]
+    },
+    {
+      "id": "difficulty-is-not-reward",
+      "module_id": "psychology-review",
+      "module_title": "Psychology & Review",
+      "module_order": 5,
+      "position": 3,
+      "title": "How difficult a trade feels does not determine its reward",
+      "topic": "Psychology",
+      "summary": "In a retrospective, he describes a profitable short that felt difficult to hold and a later long that felt easier but offered a larger reward. Extended by his Nov 6 2026 post after the multi-month 75k short objective was hit: he describes being bearish in a bull market as 'not always easy', says it 'involved countertrading a lot of people', and offers the framing that 'the market pays the path of least comfort'. The framing is offered after the campaign paid, so it is his interpretation of a result rather than a tested relationship between discomfort and reward.",
+      "points": [
+        "Emotional effort and trade outcome are different measurements.",
+        "Record uncertainty honestly instead of rewriting the trade as obvious.",
+        "A favorable outcome does not mean the entry was guaranteed.",
+        "After the 75k target filled he explained the payoff of a months-long bearish hold as compensation for being uncomfortable and 'countertrading a lot of people' in a bull market - a post-result explanation, not a rule for choosing trades."
+      ],
+      "context": "The October 13 recap discusses the September 30 short during a strong pump and the uncertainty around order flow.; also his Nov 6 2026 BTC shorts post reporting the 75k TP limits filled on the high-timeframe short campaign.",
+      "caveat": "This is a personal retrospective, not evidence that frightening trades outperform comfortable ones. The November example is a favourable outcome narrated afterwards, so it can be read as post-hoc justification as easily as insight; he supplies no losing counter-example where holding the uncomfortable side failed.",
+      "reflection": "Am I evaluating the quality of my decision, or rewarding myself for how stressful it felt - and would the same explanation sound convincing if the trade had lost?",
+      "summary_revised_utc": "2026-11-06T19:32:14Z",
+      "sources": [
+        {
+          "id": "x:2110128027263017439",
+          "url": "https://x.com/astronomer_zero/status/2110128027263017439",
+          "published_utc": "2026-10-13T21:58:20Z"
+        },
+        {
+          "id": "x:2118783935673172199",
+          "url": "https://x.com/astronomer_zero/status/2118783935673172199",
+          "published_utc": "2026-11-06T19:13:50Z"
+        }
+      ]
+    },
+    {
+      "id": "trade-selectivity-and-frequency",
+      "module_id": "psychology-review",
+      "module_title": "Psychology & Review",
+      "module_order": 5,
+      "position": 4,
+      "title": "Selectivity can take priority over trading frequency",
+      "topic": "Psychology",
+      "summary": "Astronomer frames a support area as something to assess rather than an automatic long, especially when it conflicts with his larger-month bias. He says preserving the quality of the record and avoiding forced trades can justify waiting for stronger evidence.",
+      "points": [
+        "A support test is not automatically an urgent trade.",
+        "Separate a possible countertrend opportunity from the higher-level plan.",
+        "Wait for evidence that changes the setup rather than trading to maintain activity.",
+        "Treat his suggested pace of roughly two trades per week as a personal heuristic, not a universal quota."
+      ],
+      "context": "BTC commentary around 76.6k support after an 80% short partial; he discusses whether a long has enough confirmation and says fewer trades are acceptable when no setup is offered.",
+      "caveat": "This is discretionary guidance from one trader. The post does not define an objective quality score, complete risk limits, or audited performance impact of lower frequency.",
+      "reflection": "What specific evidence would turn a watchlist level into a setup, and would the trade still be taken without a desire to stay active?",
+      "summary_revised_utc": "2026-10-19T04:26:18Z",
+      "sources": [
+        {
+          "id": "x:2098224285181747661",
+          "url": "https://x.com/astronomer_zero/status/2098224285181747661",
+          "published_utc": "2026-09-11T01:37:07Z"
+        }
+      ]
+    },
+    {
+      "id": "act-without-hindsight",
+      "module_id": "psychology-review",
+      "module_title": "Psychology & Review",
+      "module_order": 5,
+      "position": 5,
+      "title": "Separate real-time decisions from hindsight",
+      "topic": "Psychology",
+      "summary": "Astronomer argues that recognizing a move only after it happens is different from acting on a pre-existing local thesis in real time.",
+      "points": [
+        "A post-move explanation is not evidence that the decision was available beforehand.",
+        "He frames detachment from hindsight as necessary for acting on a live thesis.",
+        "His statement does not establish that every early thesis should be acted on."
+      ],
+      "context": "BTC commentary on remaining short, Aug. 28, 2026.",
+      "caveat": "This is a psychological framing by Astronomer, not a complete decision rule; the referenced local thesis and risk controls are not restated.",
+      "reflection": "What contemporaneous record would distinguish a tested live thesis from a hindsight narrative?",
+      "summary_revised_utc": "2026-10-19T04:34:23Z",
+      "sources": [
+        {
+          "id": "x:2093318261437829383",
+          "url": "https://x.com/astronomer_zero/status/2093318261437829383",
+          "published_utc": "2026-08-28T12:42:20Z"
+        }
+      ]
+    },
+    {
+      "id": "analysis-before-social-influence",
+      "module_id": "psychology-review",
+      "module_title": "Psychology & Review",
+      "module_order": 5,
+      "position": 6,
+      "title": "Form your own analysis before consuming others' views",
+      "topic": "Psychology",
+      "summary": "Astronomer argues that traders — even experienced 'financial non-advising experts' — let prominent calls contaminate their own read, and prescribes forming your own analysis first, before any social feed, then using others' views only as battle-testing.",
+      "points": [
+        "Do your own chart work first, before reading any feed, so your idea settles uncontaminated by others.",
+        "Even self-described experts get influenced: they echoed or counter-traded his 75k call rather than deriving the level themselves.",
+        "Trading with friends is enjoyable but detrimental to independent judgment.",
+        "Hardwire a buffer: his setup blocks socials/messages until TradingView has been open 30 minutes (5-minute emergency).",
+        "Only after your own analysis is formed do you compare it against others' ideas (battle-testing)."
+      ],
+      "context": "Nov 3 2026 post using his Sept 22 '75k coming' roadmap as a verifiable case study of social influence on trader decisions.",
+      "caveat": "Self-reported discipline and a single-case diagnosis; he offers no measured evidence that followers' P&L was actually compromised by echoing or counter-trading his call.",
+      "reflection": "Which of my recent levels came from my own chart work, and which did I absorb from a feed before forming my own view?",
+      "summary_revised_utc": "2026-11-03T10:49:17Z",
+      "sources": [
+        {
+          "id": "x:2117442783204327702",
+          "url": "https://x.com/astronomer_zero/status/2117442783204327702",
+          "published_utc": "2026-11-03T02:24:34Z"
+        }
+      ]
+    },
+    {
+      "id": "abandon-invalidated-plan-no-attachment",
+      "module_id": "psychology-review",
+      "module_title": "Psychology & Review",
+      "module_order": 5,
+      "position": 7,
+      "title": "Abandon an invalidated plan rather than move the goalposts",
+      "topic": "Psychology",
+      "summary": "When a trade's premise breaks, Astronomer exits for a small loss instead of redrawing the plan, and notes the pain is as much about letting go of the plan as the money - so no direction gets emotional attachment. On Oct 24 2026 he applies the same reasoning in reverse: with the long plan invalidated he immediately argues for new lows, citing the weak structural low, the failure at 80.5k, ETH MMD not holding and weekend momentum, rather than defending the long.",
+      "points": [
+        "When the plan's premise is invalidated, exit for a (relatively small) loss rather than redraw lines.",
+        "We are not here to move goalposts; sometimes the idea is simply wrong.",
+        "The hurt is not always the financial loss but letting go of the plan and admitting the bounce may not come.",
+        "An abandoned plan leads to the next - hold no emotional attachment to any direction, especially on lower timeframes.",
+        "The replacement view was justified by fresh evidence, not by the exit itself: weak structural low, 80.5k failure, ETH MMD, weekend momentum."
+      ],
+      "context": "Oct 24 2026 posts: the hourly long exited at 80.5k for a loss after the ETH MMD invalidation, then the 'fade this bounce' post generalising the same rule.",
+      "caveat": "Single loss case; the stated exit price 80.5k is his report and no exact fill or stop is independently verified. His shift to a bearish expectation is a discretionary call, not a validated consequence of the invalidation.",
+      "reflection": "Do I take invalidated plans off cleanly, or do I widen stops and re-describe the setup?",
+      "summary_revised_utc": "2026-11-03T10:57:44Z",
+      "sources": [
+        {
+          "id": "x:2114129932020564273",
+          "url": "https://x.com/astronomer_zero/status/2114129932020564273",
+          "published_utc": "2026-10-24T23:00:29Z"
+        },
+        {
+          "id": "x:2114142796710081006",
+          "url": "https://x.com/astronomer_zero/status/2114142796710081006",
+          "published_utc": "2026-10-24T23:51:36Z"
+        }
+      ]
+    },
+    {
+      "id": "distinguish-invalidation-from-discomfort",
+      "module_id": "psychology-review",
+      "module_title": "Psychology & Review",
+      "module_order": 5,
+      "position": 8,
+      "title": "Separate thesis invalidation from emotional discomfort",
+      "topic": "Psychology",
+      "summary": "Astronomer advises documenting the evidence behind a thesis before a stressful move, then reassessing when materially new information appears rather than treating a lower price or louder narrative as proof that the thesis failed.",
+      "points": [
+        "Record the reasons and invalidation before conditions become emotionally charged.",
+        "Reassess when new material information appears.",
+        "Do not equate price discomfort alone with thesis failure.",
+        "A range sweep still requires a reclaim before it can be described as a deviation.",
+        "This is Astronomer's mindset guidance, not a reason to ignore risk."
+      ],
+      "context": "BTC 'excess' mindset post, Nov. 26, 2026.",
+      "caveat": "The post supplies no objective definition of material news, reclaim, or how much loss is acceptable. The guidance should not override a pre-defined stop or risk limit.",
+      "reflection": "What pre-written observation would distinguish new thesis-changing evidence from discomfort caused only by volatility?",
+      "summary_revised_utc": "2026-11-27T23:37:11Z",
+      "sources": [
+        {
+          "id": "x:2125914994487460230",
+          "url": "https://x.com/astronomer_zero/status/2125914994487460230",
+          "published_utc": "2026-11-26T11:30:06Z"
+        }
+      ]
+    },
+    {
+      "id": "pause-public-management-to-protect-decision-quality",
+      "module_id": "psychology-review",
+      "module_title": "Psychology & Review",
+      "module_order": 5,
+      "position": 9,
+      "title": "Pause public trade management when it interferes with decision quality",
+      "topic": "Psychology",
+      "summary": "Astronomer says he is temporarily withholding lower-timeframe trade management updates because explaining the apparent conflict between local shorts and his macro-zone view had become exhausting. He frames the pause as a way to protect the quality of his own decisions and later review the trades followers made independently.",
+      "points": [
+        "Separate high-timeframe expectations from lower-timeframe execution.",
+        "Recognize when the demand to explain each management decision is becoming a distraction.",
+        "A temporary communication pause can be part of preserving a trader's process.",
+        "Review independently taken trades afterward rather than implying they were managed in real time."
+      ],
+      "context": "BTC commentary; Astronomer says the pause applies to lower-timeframe trade sharing for a day or two, while general and high-timeframe thoughts may continue.",
+      "caveat": "This is Astronomer's stated personal communication and process choice, not evidence that a pause improves results for every trader. He supplies no performance comparison or specific lower-timeframe setup.",
+      "reflection": "When does explaining or monitoring a public trade begin to interfere with executing the written plan?",
+      "summary_revised_utc": "2026-12-06T14:45:22Z",
+      "sources": [
+        {
+          "id": "x:2129585400209637393",
+          "url": "https://x.com/astronomer_zero/status/2129585400209637393",
+          "published_utc": "2026-12-06T14:34:59Z"
+        }
+      ]
+    },
+    {
+      "id": "planned-versus-executed",
+      "module_id": "evidence-limitations",
+      "module_title": "Evidence & Limitations",
+      "module_order": 6,
+      "position": 1,
+      "title": "A trading plan is not an executed trade",
+      "topic": "Execution",
+      "summary": "Astronomer distinguishes explaining a directional idea from actually entering a position, arguing that a plan becomes a trade only when execution occurs. He applies the same standard to exits: on Oct 29 2026 he says he missed the long's take-profit and states he will not report a win he did not take. On Oct 24 2026 he expects new lows after a long invalidation while noting he holds no fresh short yet, so the expectation stays an expectation. On Sep 22 2026 he published a 75k roadmap and prefaced it as 'a roadmap, not a trade (yet)', adding that his ideas are not gospel or a guarantee. Around the 75k target in November 2026 he extends the same discipline to his own plan: on Nov 5 he lists the exits he intends to take at 75k before taking them, and on Nov 7 he publishes a four-step checklist and marks only the first step complete, insisting on the gap between 'I am looking to position' and 'I am positioned', and between 'Looking to buy' and 'I just bought'. This is record-keeping discipline: analysis, intent and hindsight results should not be logged as fills.",
+      "points": [
+        "Keep thesis, plan, execution and missed execution as four separate records.",
+        "Record the moment an entry is explicitly claimed rather than inferring it from later commentary, and check execution claims against the original contemporaneous source.",
+        "Do not convert a stated directional expectation into a fill - on Oct 24 he expected new lows and said he had no fresh short.",
+        "Disclose a missed exit rather than reporting it as a captured win; he states he will not pretend otherwise.",
+        "Label forward-looking roadmaps explicitly ('a roadmap, not a trade yet', or a pre-written list of exits) so a later reader cannot mistake the expectation for an entry.",
+        "On Nov 7 2026 he tracked his own plan as 'only 1 out of 4 completed', keeping 'looking to position' apart from 'already positioned' and 'looking to buy' from 'I just bought'."
+      ],
+      "context": "BTC September short post where he calls the post a trade entry after describing confluences and a flip from a prior long; extended by his Oct 24 2026 'fade the bounce' post (expectation without a fresh short), his Oct 29 2026 long update (missed take-profit disclosed), his Sep 22 2026 75k roadmap post, and the Nov 5 and Nov 7 2026 posts around the 75k target where intended exits and a completed/pending checklist were published before and around execution.",
+      "caveat": "The posts lack exchange evidence, exact entry price, quantity and stop. The missed-TP disclosure is self-reported; no fill history is public, so neither his claims nor his omissions can be independently verified. By his own admission the Sep 22 2026 roadmap had almost no confluence behind the 75k level beyond the magnet and a possible range deviation. The Nov 7 checklist is his own accounting of his own progress, and no venue or ticket confirms any step.",
+      "reflection": "When a trader posts a checklist of intended actions, which items can you verify as done from the original wording, and which are only restated intentions?",
+      "summary_revised_utc": "2026-11-07T22:28:39Z",
+      "sources": [
+        {
+          "id": "x:2095677437665558675",
+          "url": "https://x.com/astronomer_zero/status/2095677437665558675",
+          "published_utc": "2026-09-04T00:56:51Z"
+        },
+        {
+          "id": "x:2098251319920455927",
+          "url": "https://x.com/astronomer_zero/status/2098251319920455927",
+          "published_utc": "2026-09-11T03:24:32Z"
+        },
+        {
+          "id": "x:2098326196308332799",
+          "url": "https://x.com/astronomer_zero/status/2098326196308332799",
+          "published_utc": "2026-09-11T08:22:04Z"
+        },
+        {
+          "id": "x:2102193031420231847",
+          "url": "https://x.com/astronomer_zero/status/2102193031420231847",
+          "published_utc": "2026-09-22T00:27:30Z"
+        },
+        {
+          "id": "x:2108522863888388331",
+          "url": "https://x.com/astronomer_zero/status/2108522863888388331",
+          "published_utc": "2026-10-09T11:39:59Z"
+        },
+        {
+          "id": "x:2114142796710081006",
+          "url": "https://x.com/astronomer_zero/status/2114142796710081006",
+          "published_utc": "2026-10-24T23:51:36Z"
+        },
+        {
+          "id": "x:2115905371789554095",
+          "url": "https://x.com/astronomer_zero/status/2115905371789554095",
+          "published_utc": "2026-10-29T20:35:26Z"
+        },
+        {
+          "id": "x:2118910424783687823",
+          "url": "https://x.com/astronomer_zero/status/2118910424783687823",
+          "published_utc": "2026-11-07T03:36:27Z"
+        },
+        {
+          "id": "x:2119189476463485072",
+          "url": "https://x.com/astronomer_zero/status/2119189476463485072",
+          "published_utc": "2026-11-07T22:05:18Z"
+        }
+      ]
+    },
+    {
+      "id": "confluence-not-repeated-indicators",
+      "module_id": "evidence-limitations",
+      "module_title": "Evidence & Limitations",
+      "module_order": 6,
+      "position": 2,
+      "title": "Look for different sources of evidence, not repetitions",
+      "topic": "Research process",
+      "summary": "Astronomer says a range can arise mechanically from a bounce plus an expected retrace, so he does not count that range as another independent confirmation. He presents ETH-BTC market-maker divergence as an additional, less-correlated input to his BTC bottom thesis. In a later general-method post, he adds that several models should contribute to the same idea with as little correlation as possible, after being tested with fees and variance in mind; he treats the resulting correlation judgement as discretionary rather than a mechanical certainty.",
+      "points": [
+        "Do not count a mechanically related outcome as an independent confluence.",
+        "Separate the thesis inputs from consequences of those inputs.",
+        "Treat cross-asset divergence as one attributed input, not proof by itself.",
+        "Combine models only after considering whether their evidence is genuinely distinct and whether their edge survives fees and variance."
+      ],
+      "context": "BTC bottoming-plan posts after the 56k low; Astronomer contrasts a 7.12%+ bounce/range sequence with ETH-BTC MMD. In a Nov. 28 general-method post, he cautions against relying on a single model and discusses low-correlation confluences.",
+      "caveat": "This records Astronomer's discretionary framework. His later probability illustration assumes fully uncorrelated models, a condition he says is nearly impossible in practice; neither the claimed model edges nor the framework are independently validated here, and it is not a trade trigger.",
+      "reflection": "Which observations in my own thesis are independent evidence rather than downstream expressions of the same move, and have I evaluated them after fees and plausible variance?",
+      "summary_revised_utc": "2026-11-28T22:48:27Z",
+      "sources": [
+        {
+          "id": "x:2098198957604434336",
+          "url": "https://x.com/astronomer_zero/status/2098198957604434336",
+          "published_utc": "2026-09-10T23:56:28Z"
+        },
+        {
+          "id": "x:2098658910697898020",
+          "url": "https://x.com/astronomer_zero/status/2098658910697898020",
+          "published_utc": "2026-09-12T06:24:10Z"
+        },
+        {
+          "id": "x:2099602899592712471",
+          "url": "https://x.com/astronomer_zero/status/2099602899592712471",
+          "published_utc": "2026-09-14T20:55:14Z"
+        },
+        {
+          "id": "x:2115666659218497593",
+          "url": "https://x.com/astronomer_zero/status/2115666659218497593",
+          "published_utc": "2026-10-29T04:46:53Z"
+        },
+        {
+          "id": "x:2124420657857401104",
+          "url": "https://x.com/astronomer_zero/status/2124420657857401104",
+          "published_utc": "2026-11-22T08:32:09Z"
+        },
+        {
+          "id": "x:2124588711769956794",
+          "url": "https://x.com/astronomer_zero/status/2124588711769956794",
+          "published_utc": "2026-11-22T19:39:56Z"
+        },
+        {
+          "id": "x:2126292304541691957",
+          "url": "https://x.com/astronomer_zero/status/2126292304541691957",
+          "published_utc": "2026-11-27T12:29:24Z"
+        },
+        {
+          "id": "x:2126797066949333295",
+          "url": "https://x.com/astronomer_zero/status/2126797066949333295",
+          "published_utc": "2026-11-28T21:55:09Z"
+        }
+      ]
+    },
+    {
+      "id": "sentiment-as-a-contrary-input",
+      "module_id": "evidence-limitations",
+      "module_title": "Evidence & Limitations",
+      "module_order": 6,
+      "position": 3,
+      "title": "Use sentiment as contextual, not standalone, evidence",
+      "topic": "Research process",
+      "summary": "Astronomer treats crowded public conviction as one input against the prevailing trade, paired with his other confluences rather than used alone. In the August short update he used a broadly bullish crowd as part of the case against his BTC short; in the September sentiment-map post he framed extreme bearish sentiment sub-60k as the reason he went long with stops far away. In the Nov 1 masterplan reminder the condition for committing his final spot buy is explicit: buy when the masses and mainstream accounts go silent, not while they are still endorsing a rescue of the market. On Oct 2 2026 he also tracked the opposite migration - accounts that had called 75k impossible putting it on the table only after price had fallen - as a running read on whether his level was still contrarian or had become consensus. Approaching and then trading below 75k on Nov 9, he says the next long phase still requires time and evidence of bulls admitting error alongside indiscriminate shorting; he does not describe price alone as enough to flip.",
+      "points": [
+        "He treats crowded public conviction as potentially contrary information.",
+        "He explicitly pairs sentiment with other confluences before acting.",
+        "In the Nov 1 reminder the trigger for the last spot buy is crowd silence, not a price print on its own.",
+        "Sentiment is described as a tool for confirming the opposite of what most people expect, and a single example moving his way does not validate it as a universal signal.",
+        "On Oct 2 2026 he noted that the same accounts which called 75k impossible were putting it on the table only after price had fallen, and used that migration as evidence about his own position in the crowd.",
+        "On Nov 9 he says he waits for explicit capitulation and indiscriminate shorting before flipping long, even after the downside objective; this is his discretionary confirmation rule, not a tested signal."
+      ],
+      "context": "Aug 28 2026 BTC-short first-profit update and Sep 25 2026 sentiment-map post, extended by the Nov 1 2026 masterplan reminder ahead of the final planned spot buy, the Oct 2 2026 post about bulls back-paddling on 75k, the Nov 5 2026 final-push short post, and the Nov 9 post describing the still-unmet sentiment conditions for a long flip after the downside move.",
+      "caveat": "These are his attributed readings of crowd mood. No sentiment series, sampling method or counterfactual sample is supplied, and the Oct 2 observation names no accounts and measures nothing. The Nov 9 description of capitulation and aggressive shorting gives no thresholds or sample. Selected examples where the contrary read worked are not evidence that it works generally.",
+      "reflection": "How would you define a measurable capitulation-and-crowding checklist before allowing sentiment to override a price-only reversal impulse?",
+      "summary_revised_utc": "2026-11-09T17:31:24Z",
+      "sources": [
+        {
+          "id": "x:2093463796002246796",
+          "url": "https://x.com/astronomer_zero/status/2093463796002246796",
+          "published_utc": "2026-08-28T22:20:38Z"
+        },
+        {
+          "id": "x:2103614153487532322",
+          "url": "https://x.com/astronomer_zero/status/2103614153487532322",
+          "published_utc": "2026-09-25T22:34:32Z"
+        },
+        {
+          "id": "x:2106164658868822506",
+          "url": "https://x.com/astronomer_zero/status/2106164658868822506",
+          "published_utc": "2026-10-02T23:29:19Z"
+        },
+        {
+          "id": "x:2117022008286618019",
+          "url": "https://x.com/astronomer_zero/status/2117022008286618019",
+          "published_utc": "2026-11-01T22:32:33Z"
+        },
+        {
+          "id": "x:2118486278488592689",
+          "url": "https://x.com/astronomer_zero/status/2118486278488592689",
+          "published_utc": "2026-11-05T23:31:03Z"
+        },
+        {
+          "id": "x:2119662470117953996",
+          "url": "https://x.com/astronomer_zero/status/2119662470117953996",
+          "published_utc": "2026-11-09T05:24:48Z"
+        }
+      ]
+    },
+    {
+      "id": "words-versus-revealed-positioning",
+      "module_id": "evidence-limitations",
+      "module_title": "Evidence & Limitations",
+      "module_order": 6,
+      "position": 4,
+      "title": "Read positioning behaviour, not stated bias",
+      "topic": "Research process",
+      "summary": "In his Nov 1 2026 sentiment-map update Astronomer argues that crowd sentiment should not be read off stated opinions at all: a large group saying 'bullish' is not evidence of bullish exposure. He treats the useful signal as the behaviour that leaks through - someone who always talks bullish suddenly disclosing an actual long, a call repeated at an unusually high rate, cynicism, confusion, boredom, or a stubborn account abruptly conceding it was wrong. On Oct 26 2026 he reduces the same idea to a rule: sentiment is measured through a convex long/short discrepancy read from post frequency and context, then verified through orders rather than from 'everyone wants lower'.",
+      "points": [
+        "Stated direction is weak evidence; who says it and how they normally behave matters more.",
+        "A positioning disclosure from an account that usually hides positions is a stronger tell than repeated bullish commentary.",
+        "Frequency shifts - the same call repeated far more often than usual - are themselves information.",
+        "Emotional tells (cynicism, confusion, boredom, sudden public concessions) mark extremes better than post counts.",
+        "Pair the sentiment read with order-flow checks - 'verified through orders' - rather than trading stated opinion.",
+        "He needs the crowd to abandon its levels outright before turning bullish, not merely to sound less confident."
+      ],
+      "context": "Nov 1 2026 BTC sentiment-map update after the flush below the prior range, plus the Oct 26 2026 post arguing that a bearish timeline is not a price signal.",
+      "caveat": "This is Astronomer's own discretionary read, not a validated or reproducible indicator. The behavioural tells are his interpretation of public posting patterns, no measurement or sample is published, and his claimed earlier sentiment-top call is self-reported and unaudited.",
+      "reflection": "If I copied this read, which tells could I observe systematically, and how would I stop my own bias from deciding which 'tells' count?",
+      "summary_revised_utc": "2026-11-03T10:57:44Z",
+      "sources": [
+        {
+          "id": "x:2114512761598386579",
+          "url": "https://x.com/astronomer_zero/status/2114512761598386579",
+          "published_utc": "2026-10-26T00:21:42Z"
+        },
+        {
+          "id": "x:2116815446733213723",
+          "url": "https://x.com/astronomer_zero/status/2116815446733213723",
+          "published_utc": "2026-11-01T08:51:45Z"
+        }
+      ]
+    },
+    {
+      "id": "production-cost-as-historical-context",
+      "module_id": "evidence-limitations",
+      "module_title": "Evidence & Limitations",
+      "module_order": 6,
+      "position": 5,
+      "title": "Treat production cost as historical context, not a timing signal",
+      "topic": "Research process",
+      "summary": "Astronomer uses estimated BTC electricity cost as macro stress context and explicitly distinguishes a recurring historical relationship from a guaranteed outcome or exact-bottom forecast.",
+      "points": [
+        "Use production-cost estimates as one macro context input.",
+        "Separate historical coincidence from a guaranteed outcome.",
+        "Do not convert a broad cost estimate into a precise entry timing signal."
+      ],
+      "context": "BTC macro-bottom thesis at a stated 56k, with Astronomer's estimated electricity cost at 60.3k.",
+      "caveat": "The cost estimate, historical occurrence count and methodology are Astronomer's claims and are not independently verified here. Mining cost structures vary and no execution follows from this post.",
+      "reflection": "What assumptions and data sources would I need to test before relying on a production-cost estimate?",
+      "summary_revised_utc": "2026-11-27T23:47:45Z",
+      "sources": [
+        {
+          "id": "x:2025174997204172920",
+          "url": "https://x.com/astronomer_zero/status/2025174997204172920",
+          "published_utc": "2026-02-21T11:45:19Z"
+        },
+        {
+          "id": "x:2124039657189200245",
+          "url": "https://x.com/astronomer_zero/status/2124039657189200245",
+          "published_utc": "2026-11-21T07:18:11Z"
+        }
+      ]
+    },
+    {
+      "id": "cross-market-comparative-study",
+      "module_id": "evidence-limitations",
+      "module_title": "Evidence & Limitations",
+      "module_order": 6,
+      "position": 6,
+      "title": "Use cross-market study to broaden BTC research",
+      "topic": "Research process",
+      "summary": "Astronomer recommends studying gold and other assets that he believes carry less narrative agenda as a way to develop a broader understanding of BTC beyond BTC-only data.",
+      "points": [
+        "Compare BTC with markets outside crypto.",
+        "Treat cross-market observation as research context rather than a standalone signal.",
+        "Question whether a market's narrative incentives may distort interpretation."
+      ],
+      "context": "A general BTC-research comment naming gold; no timeframe, method, correlation study, or trade setup was supplied.",
+      "caveat": "This is Astronomer's stated research preference, not evidence that gold predicts BTC or a validated trading rule. The post supplies no measurement method or causal claim.",
+      "reflection": "Which cross-market comparison would add independent context to a BTC thesis, and what evidence would prevent it from becoming narrative fitting?",
+      "summary_revised_utc": "2026-12-06T09:45:10Z",
+      "sources": [
+        {
+          "id": "x:2129507984451801492",
+          "url": "https://x.com/astronomer_zero/status/2129507984451801492",
+          "published_utc": "2026-12-06T09:27:22Z"
+        }
+      ]
+    }
+  ]
+}

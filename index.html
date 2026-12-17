@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="An educational, read-only study archive of Astronomer's public Bitcoin trading commentary, organised into six modules for learning trading concepts. Educational only; not financial advice.">
+  <title>Bitcoin Trading Lessons</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#lessons">Skip to lessons</a>
+
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="Bitcoin Trading Lessons, back to top">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Trading Lessons</span>
+        <span class="brand-tag">Study archive</span>
+      </a>
+      <div class="topbar-tools">
+        <div class="search-pill">
+          <label class="visually-hidden" for="search">Search lessons</label>
+          <input id="search" type="search" autocomplete="off" spellcheck="false" placeholder="Search lessons&hellip;" aria-keyshortcuts="/ Meta+K Control+K" disabled>
+          <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme">
+          <span class="theme-toggle-icon" aria-hidden="true"></span>
+          <span class="theme-toggle-label" id="theme-toggle-label">Light</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <p class="eyebrow" id="hero-eyebrow">Educational archive &middot; Bitcoin</p>
+      <h1 class="hero-title" id="hero-title">Bitcoin trading, studied as <em>lessons</em></h1>
+      <p class="lede" id="hero-lede">Six modules that organise Astronomer's public commentary into durable concepts &mdash; context, levels, risk, execution, psychology, and evidence &mdash; so you can study how a trader reasons, not what to trade.</p>
+      <dl class="kpi-strip" id="kpi-strip" aria-label="Archive summary">
+        <div class="kpi">
+          <dt class="kpi-label">Modules</dt>
+          <dd class="kpi-value" id="kpi-modules">6</dd>
+        </div>
+        <div class="kpi">
+          <dt class="kpi-label">Lessons</dt>
+          <dd class="kpi-value" id="kpi-lessons">53</dd>
+        </div>
+        <div class="kpi">
+          <dt class="kpi-label">Source posts on X</dt>
+          <dd class="kpi-value" id="kpi-sources">141</dd>
+        </div>
+        <div class="kpi">
+          <dt class="kpi-label">Access</dt>
+          <dd class="kpi-value kpi-value-text" id="kpi-access">Read-only</dd>
+        </div>
+      </dl>
+      <p class="meta-line" id="data-meta" aria-live="polite">Read-only study archive &middot; all timestamps in UTC</p>
+    </div>
+  </section>
+
+  <nav class="filterbar" id="filterbar" aria-label="Filter lessons by module">
+    <div class="wrap filterbar-inner">
+      <div class="module-nav" id="module-nav" role="group" aria-label="Filter by module"></div>
+      <p class="result-count" id="result-count" aria-live="polite">53 lessons</p>
+    </div>
+  </nav>
+
+  <main class="wrap" id="main">
+    <section class="lessons" id="lessons" aria-label="Lessons" tabindex="-1">
+      <p class="status-message" id="lessons-status">Loading lessons&hellip;</p>
+      <noscript><p class="status-message">This archive needs JavaScript enabled to render the lessons. No data leaves your device.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="wrap footer-inner">
+      <p class="eyebrow footer-eyebrow">About this archive</p>
+      <p class="footer-note" id="footer-note">An independent, read-only study archive of Astronomer's (@astronomer_zero) public commentary on X, organised to help you learn trading concepts. Lesson framings and source posts are his; this archive is not affiliated with or endorsed by him.</p>
+      <p class="footer-note footer-fine">Educational only &mdash; not financial advice.</p>
+    </div>
+  </footer>
+</body>
+</html>
